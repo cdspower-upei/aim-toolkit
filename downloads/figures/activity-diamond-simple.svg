@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 600" class="ad ads" font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" role="img" aria-labelledby="ads-title ads-desc">
+  <title id="ads-title">The Activity Diamond, simplified</title>
+  <desc id="ads-desc">Four corners: Person on the left, the one taking part; Pursuit on the right, what they want to achieve and why it matters to them; Tools, Rules and Setting at the top, the technology, written rules and the place it happens, where the technology sits; Community, Roles and Norms at the bottom, the people involved, who does what, and unwritten expectations. Each corner is joined to every other, and at the centre is the question: Whose direction? Volition, what moves the person to take part, leads into Person. Pursuit leads to Outcomes and Experiences, what the activity produces and how it feels. An arrow runs beneath the diagram from Outcomes and Experiences back to Volition: outcomes and experiences shape volition the next time.</desc>
+  <style>.ad{--bg:#FFFFFF;--ink:#1F1A17;--muted:#5E5650;--accent:#8B2004;--on-accent:#FFFFFF;--accent-hover:#6E1903;--band:#8B2004;--on-band:#FFFFFF;--gold:#FBB040;--tint:#F7F4EF;--signal:#4A6E1C;--rule:#5E5650;--hair:#D9D2C9;--focus:#8B2004;--sans:'Atkinson Hyperlegible Next','Atkinson Hyperlegible',Arial,sans-serif}
+.ad{background:#fff}
+.ad text{fill:var(--ink);font-family:var(--sans)}
+.ad .edge{fill:none;stroke:var(--ink);stroke-width:4;stroke-linecap:butt}
+.ad .l-interaction{stroke-dasharray:none}
+.ad .l-action{stroke-dasharray:16 10}
+.ad .l-participation{stroke-dasharray:16 7 3 7}
+.ad .ah{fill:var(--ink)}
+.ad .ah-on{fill:var(--accent)}
+.ad .edge.tip{marker-start:url(#ad-ah);marker-end:url(#ad-ah)}
+.ad .node{fill:var(--bg);stroke:var(--ink);stroke-width:2.5}
+.ad .node.tech{fill:var(--band);stroke:var(--band)}
+.ad text.tech-t{fill:var(--on-band)}
+.ad .corner{font-size:22px;font-weight:700}
+.ad .sub{font-size:15px;fill:var(--muted)}
+.ad text.sub.tech-t{fill:var(--on-band)}
+.ad .q{font-size:17px;font-weight:600}
+.ad .badge circle{fill:var(--bg);stroke:var(--ink);stroke-width:2.5}
+.ad .badge text{font-size:16px;font-weight:800}
+.ad .centre-ring{fill:var(--bg);stroke:var(--signal);stroke-width:3}
+.ad .centre-ring.inner{stroke-width:1.5}
+.ad text.centre-t{font-size:19px;font-weight:800;fill:var(--signal)}
+.ad .start{font-size:18px}
+.ad .start tspan.b{font-weight:800}
+.ad .legend{font-size:15px;fill:var(--muted)}
+.ad .on .edge{stroke:var(--accent);stroke-width:7}
+.ad .on .edge.tip{marker-start:url(#ad-ah-on);marker-end:url(#ad-ah-on)}
+.ad .on .badge circle{fill:var(--accent);stroke:var(--accent)}
+.ad .on .badge text{fill:var(--on-accent)}
+.ad .on .q{fill:var(--accent)}
+.ad.centre-on .centre-ring{stroke-width:6}
+.ad [data-edge]{cursor:pointer}
+.ad .link line{stroke:var(--rule);stroke-width:2.5}
+.ad .flow{stroke:var(--ink);stroke-width:3.5}
+.ad .node.side{fill:var(--tint);stroke:var(--muted);stroke-width:2;stroke-dasharray:8 5}
+.ad .corner.sm{font-size:20px}
+.ad .loop{fill:none;stroke:var(--muted);stroke-width:2.5}
+.ad .ah-loop{fill:var(--muted)}
+.ad .loop-bg{fill:var(--bg)}
+.ad .loop-t{font-size:16px;font-style:italic;fill:var(--muted)}
+.ad .link-l{stroke:var(--rule);stroke-width:2.5}
+.ad .hair-l{stroke:var(--hair);stroke-width:1.5}
+.ad [data-part]{cursor:pointer}
+.ad .on .node{stroke:var(--accent);stroke-width:6}
+.ad .on .node.tech{stroke:var(--gold)}
+.ad .on .centre-ring{stroke:var(--accent);stroke-width:5}
+.ad .on text.centre-t{fill:var(--accent)}</style>
+  <defs>
+    <marker id="ads-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="ah"/></marker>
+    <marker id="ads-ah-loop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="ah-loop"/></marker>
+  </defs>
+
+  <!-- Edges: every corner joined to every other (drawn under the boxes) -->
+  <g class="link">
+    <line x1="380" y1="270" x2="620" y2="80"/>
+    <line x1="620" y1="80" x2="860" y2="270"/>
+    <line x1="860" y1="270" x2="620" y2="460"/>
+    <line x1="620" y1="460" x2="380" y2="270"/>
+    <line x1="380" y1="270" x2="860" y2="270"/>
+    <line x1="620" y1="80" x2="620" y2="460"/>
+  </g>
+
+  <!-- Into and out of the activity -->
+  <line x1="222" y1="270" x2="272" y2="270" class="flow" marker-end="url(#ads-ah)"/>
+  <line x1="962" y1="270" x2="1014" y2="270" class="flow" marker-end="url(#ads-ah)"/>
+
+  <!-- Over time: outcomes and experiences feed back into volition -->
+  <path d="M1120 324 V556 H122 V330" class="loop" marker-end="url(#ads-ah-loop)"/>
+  <rect x="415" y="540" width="410" height="32" class="loop-bg"/>
+  <text x="620" y="562" text-anchor="middle" class="loop-t">outcomes and experiences shape volition next time</text>
+
+  <!-- Centre -->
+  <circle cx="620" cy="270" r="62" class="centre-ring"/>
+  <circle cx="620" cy="270" r="55" class="centre-ring inner"/>
+  <text x="620" y="264" text-anchor="middle" class="centre-t">Whose</text>
+  <text x="620" y="288" text-anchor="middle" class="centre-t">direction?</text>
+
+  <!-- Corners -->
+  <rect x="440" y="30" width="360" height="100" rx="12" class="node tech"/>
+  <text x="620" y="66" text-anchor="middle" class="corner tech-t">Tools, Rules and Setting</text>
+  <text x="620" y="92" text-anchor="middle" class="sub tech-t">technology, written rules,</text>
+  <text x="620" y="113" text-anchor="middle" class="sub tech-t">the place it happens</text>
+
+  <rect x="278" y="222" width="204" height="96" rx="12" class="node"/>
+  <text x="380" y="262" text-anchor="middle" class="corner">Person</text>
+  <text x="380" y="290" text-anchor="middle" class="sub">the one taking part</text>
+
+  <rect x="758" y="222" width="204" height="96" rx="12" class="node"/>
+  <text x="860" y="256" text-anchor="middle" class="corner">Pursuit</text>
+  <text x="860" y="282" text-anchor="middle" class="sub">what they want to achieve,</text>
+  <text x="860" y="303" text-anchor="middle" class="sub">and why it matters</text>
+
+  <rect x="425" y="410" width="390" height="100" rx="12" class="node"/>
+  <text x="620" y="446" text-anchor="middle" class="corner">Community, Roles and Norms</text>
+  <text x="620" y="472" text-anchor="middle" class="sub">the people involved, who does what,</text>
+  <text x="620" y="493" text-anchor="middle" class="sub">unwritten expectations</text>
+
+  <!-- Around the activity -->
+  <rect x="22" y="216" width="200" height="108" rx="12" class="node side"/>
+  <text x="122" y="256" text-anchor="middle" class="corner">Volition</text>
+  <text x="122" y="284" text-anchor="middle" class="sub">what moves them</text>
+  <text x="122" y="305" text-anchor="middle" class="sub">to take part</text>
+
+  <rect x="1020" y="210" width="200" height="114" rx="12" class="node side"/>
+  <text x="1120" y="244" text-anchor="middle" class="corner sm">Outcomes and</text>
+  <text x="1120" y="268" text-anchor="middle" class="corner sm">Experiences</text>
+  <text x="1120" y="292" text-anchor="middle" class="sub">what it produces,</text>
+  <text x="1120" y="313" text-anchor="middle" class="sub">and how it feels</text>
+</svg>

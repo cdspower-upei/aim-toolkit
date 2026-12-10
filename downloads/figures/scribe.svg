@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 560" class="ad ascribe" font-family="Atkinson Hyperlegible Next, Atkinson Hyperlegible, Arial, sans-serif" role="img" aria-labelledby="sc-title sc-desc">
+  <title id="sc-title">The scribe: acting through a person or in their place</title>
+  <desc id="sc-desc">Two rows show the same activity, a sender writing a letter with a scribe. In the top row, the scribe acts through the sender: the sender says the words, the scribe writes them down as given, and the letter carries the sender's words. Whose direction? The sender's. In the bottom row, the scribe acts in the sender's place: the sender gives the gist, the scribe writes it their own way, and the letter carries the scribe's words. Whose direction? The scribe's. A note at the bottom says the scribe can be a person or an AI, and that what matters is whose direction the letter follows.</desc>
+  <style>.ad{--bg:#FFFFFF;--ink:#1F1A17;--muted:#5E5650;--accent:#8B2004;--on-accent:#FFFFFF;--accent-hover:#6E1903;--band:#8B2004;--on-band:#FFFFFF;--gold:#FBB040;--tint:#F7F4EF;--signal:#4A6E1C;--rule:#5E5650;--hair:#D9D2C9;--focus:#8B2004;--sans:'Atkinson Hyperlegible Next','Atkinson Hyperlegible',Arial,sans-serif}
+.ad{background:#fff}
+.ad text{fill:var(--ink);font-family:var(--sans)}
+.ad .edge{fill:none;stroke:var(--ink);stroke-width:4;stroke-linecap:butt}
+.ad .l-interaction{stroke-dasharray:none}
+.ad .l-action{stroke-dasharray:16 10}
+.ad .l-participation{stroke-dasharray:16 7 3 7}
+.ad .ah{fill:var(--ink)}
+.ad .ah-on{fill:var(--accent)}
+.ad .edge.tip{marker-start:url(#ad-ah);marker-end:url(#ad-ah)}
+.ad .node{fill:var(--bg);stroke:var(--ink);stroke-width:2.5}
+.ad .node.tech{fill:var(--band);stroke:var(--band)}
+.ad text.tech-t{fill:var(--on-band)}
+.ad .corner{font-size:22px;font-weight:700}
+.ad .sub{font-size:15px;fill:var(--muted)}
+.ad text.sub.tech-t{fill:var(--on-band)}
+.ad .q{font-size:17px;font-weight:600}
+.ad .badge circle{fill:var(--bg);stroke:var(--ink);stroke-width:2.5}
+.ad .badge text{font-size:16px;font-weight:800}
+.ad .centre-ring{fill:var(--bg);stroke:var(--signal);stroke-width:3}
+.ad .centre-ring.inner{stroke-width:1.5}
+.ad text.centre-t{font-size:19px;font-weight:800;fill:var(--signal)}
+.ad .start{font-size:18px}
+.ad .start tspan.b{font-weight:800}
+.ad .legend{font-size:15px;fill:var(--muted)}
+.ad .on .edge{stroke:var(--accent);stroke-width:7}
+.ad .on .edge.tip{marker-start:url(#ad-ah-on);marker-end:url(#ad-ah-on)}
+.ad .on .badge circle{fill:var(--accent);stroke:var(--accent)}
+.ad .on .badge text{fill:var(--on-accent)}
+.ad .on .q{fill:var(--accent)}
+.ad.centre-on .centre-ring{stroke-width:6}
+.ad [data-edge]{cursor:pointer}
+.ad .link line{stroke:var(--rule);stroke-width:2.5}
+.ad .flow{stroke:var(--ink);stroke-width:3.5}
+.ad .node.side{fill:var(--tint);stroke:var(--muted);stroke-width:2;stroke-dasharray:8 5}
+.ad .corner.sm{font-size:20px}
+.ad .loop{fill:none;stroke:var(--muted);stroke-width:2.5}
+.ad .ah-loop{fill:var(--muted)}
+.ad .loop-bg{fill:var(--bg)}
+.ad .loop-t{font-size:16px;font-style:italic;fill:var(--muted)}
+.ad .link-l{stroke:var(--rule);stroke-width:2.5}
+.ad .hair-l{stroke:var(--hair);stroke-width:1.5}
+.ad [data-part]{cursor:pointer}
+.ad .on .node{stroke:var(--accent);stroke-width:6}
+.ad .on .node.tech{stroke:var(--gold)}
+.ad .on .centre-ring{stroke:var(--accent);stroke-width:5}
+.ad .on text.centre-t{fill:var(--accent)}</style>
+  <defs>
+    <marker id="sc-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4.5" markerHeight="4.5" markerUnits="strokeWidth" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="ah"/></marker>
+  </defs>
+  <text x="30" y="30" class="corner">Acting through the sender</text>
+  <rect x="30" y="55" width="210" height="110" rx="12" class="node"/>
+  <text x="135" y="102" text-anchor="middle" class="corner">Sender</text>
+  <text x="135" y="130" text-anchor="middle" class="sub">holds the message</text>
+  <line x1="242" y1="110" x2="374" y2="110" class="flow" marker-end="url(#sc-ah)"/>
+  <text x="308" y="94" text-anchor="middle" class="sub">says the words</text>
+  <rect x="380" y="55" width="210" height="110" rx="12" class="node"/>
+  <text x="485" y="102" text-anchor="middle" class="corner">Scribe</text>
+  <text x="485" y="130" text-anchor="middle" class="sub">a supporting task</text>
+  <line x1="592" y1="110" x2="724" y2="110" class="flow" marker-end="url(#sc-ah)"/>
+  <text x="658" y="94" text-anchor="middle" class="sub">writes them down</text>
+  <rect x="730" y="55" width="230" height="110" rx="12" class="node"/>
+  <text x="845" y="102" text-anchor="middle" class="corner">Letter</text>
+  <text x="845" y="130" text-anchor="middle" class="sub">the sender's words</text>
+  <line x1="962" y1="110" x2="1040" y2="110" class="link-l"/>
+  <circle cx="1125" cy="110" r="85" class="centre-ring"/>
+  <circle cx="1125" cy="110" r="78" class="centre-ring inner"/>
+  <text x="1125" y="96" text-anchor="middle" class="centre-t">Whose</text>
+  <text x="1125" y="118" text-anchor="middle" class="centre-t">direction?</text>
+  <text x="1125" y="146" text-anchor="middle" class="corner sm">The sender's</text>
+  <text x="30" y="280" class="corner">Acting in the sender's place</text>
+  <rect x="30" y="305" width="210" height="110" rx="12" class="node"/>
+  <text x="135" y="352" text-anchor="middle" class="corner">Sender</text>
+  <text x="135" y="380" text-anchor="middle" class="sub">holds the message</text>
+  <line x1="242" y1="360" x2="374" y2="360" class="flow" marker-end="url(#sc-ah)"/>
+  <text x="308" y="344" text-anchor="middle" class="sub">gives the gist</text>
+  <rect x="380" y="305" width="210" height="110" rx="12" class="node"/>
+  <text x="485" y="352" text-anchor="middle" class="corner">Scribe</text>
+  <text x="485" y="380" text-anchor="middle" class="sub">takes the core</text>
+  <line x1="592" y1="360" x2="724" y2="360" class="flow" marker-end="url(#sc-ah)"/>
+  <text x="658" y="344" text-anchor="middle" class="sub">writes it their way</text>
+  <rect x="730" y="305" width="230" height="110" rx="12" class="node"/>
+  <text x="845" y="352" text-anchor="middle" class="corner">Letter</text>
+  <text x="845" y="380" text-anchor="middle" class="sub">the scribe's words</text>
+  <line x1="962" y1="360" x2="1040" y2="360" class="link-l"/>
+  <circle cx="1125" cy="360" r="85" class="centre-ring"/>
+  <circle cx="1125" cy="360" r="78" class="centre-ring inner"/>
+  <text x="1125" y="346" text-anchor="middle" class="centre-t">Whose</text>
+  <text x="1125" y="368" text-anchor="middle" class="centre-t">direction?</text>
+  <text x="1125" y="396" text-anchor="middle" class="corner sm">The scribe's</text>
+  <line x1="30" y1="505" x2="1210" y2="505" class="hair-l"/>
+  <text x="620" y="540" text-anchor="middle" class="loop-t">The scribe can be a person or an AI. What matters is whose direction the letter follows.</text>
+</svg>
