@@ -4,6 +4,9 @@ type: report
 title: "Universal Design for AI-Mediated (AIM) Activities"
 version: "0.9 (preprint)"
 license: CC-BY-4.0
+doi: 10.5281/zenodo.25036300
+url: "https://doi.org/10.5281/zenodo.25036300"
+repository-code: "https://github.com/cdspower-upei/aim-toolkit"
 authors:
   - family-names: Power
     given-names: Christopher

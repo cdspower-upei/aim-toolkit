@@ -194,7 +194,7 @@ The six checks for design were developed by the author through a series of worki
 
 Version 0.9 (preprint), December 2026. Comments on this draft are welcome and will shape Version 1.0. Please indicate which part of the toolkit you are commenting on and, where possible, describe the activity in which you applied it.
 
-**Suggested citation:** Power, C. (2026). *Universal Design for AI-Mediated (AIM) Activities*, Version 0.9 (preprint). Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+**Suggested citation:** Power, C. (2026). *Universal Design for AI-Mediated (AIM) Activities*, Version 0.9 (preprint). Zenodo. https://doi.org/10.5281/zenodo.25036300
 
 # References
 

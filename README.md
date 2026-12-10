@@ -8,7 +8,7 @@ Version 0.9 (preprint), December 2026. Licensed under CC BY 4.0 (see [LICENSE.md
 
 The toolkit is aligned with *The Approach Behind the Toolkit* ([approach/the-approach.md](approach/the-approach.md)), which sets out the ideas behind it.
 
-**Cite as:** Power, C. (2026). *Universal Design for AI-Mediated (AIM) Activities* (Version 0.9, preprint). Zenodo. DOI to be added. See [CITATION.cff](CITATION.cff).
+**Cite as:** Power, C. (2026). *Universal Design for AI-Mediated (AIM) Activities* (Version 0.9, preprint). Zenodo. https://doi.org/10.5281/zenodo.25036300. See [CITATION.cff](CITATION.cff).
 
 ## What is in the package
 
