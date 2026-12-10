@@ -1,6 +1,5 @@
 cff-version: 1.2.0
 message: "If you use or adapt this toolkit, please cite it as below."
-type: report
 title: "Universal Design for AI-Mediated (AIM) Activities"
 version: "0.9 (preprint)"
 license: CC-BY-4.0
@@ -40,3 +39,18 @@ abstract: >-
   three path guides, two worksheets, a 90-minute workshop plan, a poster and
   two worked cases, each as an accessible PDF, Word document and Markdown,
   and a document on the approach behind it.
+preferred-citation:
+  type: report
+  title: "Universal Design for AI-Mediated (AIM) Activities"
+  version: "0.9 (preprint)"
+  year: 2026
+  month: 12
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.25036300
+  url: "https://doi.org/10.5281/zenodo.25036300"
+  authors:
+    - family-names: Power
+      given-names: Christopher
+      affiliation: "School of Mathematical and Computational Sciences, University of Prince Edward Island"
+      orcid: "https://orcid.org/0000-0001-9486-8043"
