@@ -1,6 +1,6 @@
 ---
 title: Universal Design for AI-Mediated (AIM) Activities
-subtitle: Planning: Bringing AI into an Activity
+subtitle: Plan: Bring AI into an Activity
 orientation: portrait
 ---
 
@@ -14,7 +14,7 @@ Planning is how a team keeps that direction with people. This guide takes you th
 
 **What it takes:** one 90-minute workshop with people from every position the technology will affect (see the Workshop Plan), and the Planning Worksheet, one copy per position. The questions refer to "the technology", because AI is increasingly embedded in a huge variety of different systems we use every day.
 
-# The seven steps
+# Follow the Seven Steps
 
 Each step points to the part of the Field Guide it uses. The examples come from the two cases in this package: feedback on student essays, and decision letters in a public service.
 
@@ -24,7 +24,7 @@ Describe what people are doing and why, in two or three sentences, before you de
 
 *Example:* for the students, the core is building an argument; grammar and formatting are supporting tasks. For Sam, the instructor, the core is reading each argument and saying, in Sam's own words, how to make it stronger.
 
-*Field Guide:* "The core of the pursuit and supporting tasks".
+*Field Guide:* "Find the Core of the Pursuit".
 
 ## 2. List whose activity it is
 
@@ -34,11 +34,11 @@ A technology rarely acts only on the person using it. List everyone whose activi
 
 ## 3. Ask whose direction
 
-Before anything else, ask whose direction the activity would follow for each person on your list: theirs, through the technology, or the technology's, in their place. Place the planned use on the "Whose direction?" table. Then ask from the other side: could the people it acts on respond to it, choose the defaults, or refuse? And note who is deciding who directs.
+Before anything else, ask whose direction the activity would follow for each person on your list: theirs, through the technology, or the technology's, in their place. Place the planned use on the "Whose direction?" table in "Ask Who Is Directing?". Then ask from the other side: could the people it acts on respond to it, choose the defaults, or refuse? And note who is deciding who directs.
 
 *Example:* a tool that drafts every feedback comment for Sam to approve moves Sam from writing feedback to checking it, on the part of teaching Sam came for. The students have no say and no way to opt out.
 
-*Field Guide:* "Whose direction?"
+*Field Guide:* "Ask Who Is Directing?"
 
 ## 4. Walk the six questions as a forecast
 
@@ -46,7 +46,7 @@ Take each of the six questions on the AIM Diamond and ask what would change for 
 
 *Example:* the summarizing tool could drop the one fact a decision turns on, and at 60 files a day no caseworker would have time to catch it (question 3). Clients would not know whether anyone read their file (question 4).
 
-*Field Guide:* "The six questions".
+*Field Guide:* "Ask Six Questions".
 
 ## 5. Look around the AIM Diamond
 
@@ -60,19 +60,19 @@ Ask who is choosing the technology and its rules, and whether the people affecte
 
 There are three good answers:
 
-- **Not now.** The technology would take over the core of the pursuit, or the barriers you found cannot be fixed before it arrives.
-- **Yes, for supporting tasks only.** People keep the core; the technology takes the steps that just get it done.
-- **Yes, on stated terms.** Write the terms down: who directs it, what it may and may not do, how its output is checked, what is recorded about people's use of it, and what pace is expected.
+- **Not now:** The technology would take over the core of the pursuit, or the barriers you found cannot be fixed before it arrives.
+- **Yes, for supporting tasks only:** People keep the core; the technology takes the steps that just get it done.
+- **Yes, on stated terms:** Write the terms down: who directs it, what it may and may not do, how its output is checked, what is recorded about people's use of it, and what pace is expected.
 
 Test the decision and every term against the six checks, as you would any fix. The decision to bring in a technology is itself a design.
 
 *Example:* the department chose "yes, for supporting tasks only". Instructors write the comments on each argument; the tool may check them for clarity and tone; comments sit beside the sentences they refer to; turnaround is set at the pace of careful reading; and no one's use is reported.
 
-*Field Guide:* "Before you adopt a fix".
+*Field Guide:* "Make Six Checks".
 
 ## 7. Set when to walk it again
 
-Name the changes that will send you back to the AIM Diamond: a new model or vendor, a change to the rules or targets, the technology taking on more on its own, new people in the activity. Walk it again at least once a year, and if a problem turns up in the meantime, use the Fixing guide.
+Name the changes that will send you back to the AIM Diamond: a new model or vendor, a change to the rules or targets, the technology taking on more on its own, new people in the activity. Walk it again at least once a year, and if a problem turns up in the meantime, use the Fix guide.
 
 # If you are designing the technology
 

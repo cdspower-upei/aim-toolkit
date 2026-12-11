@@ -409,7 +409,7 @@ h2,h3{font-weight:700}
 /* Title area: on the ground, not a coloured band */
 .band{background:none;color:var(--ink);border-bottom:0}
 .band .wrap{padding-block:0 8px}
-.band p{color:var(--muted);font-size:19px}
+.band p{color:var(--muted);font-size:clamp(16px,1.8vw,19px);max-width:none}
 .band a{color:var(--accent)}
 .band .loc{--l-on:var(--accent);--l-off:var(--rule);--l-bg:var(--card);--l-sig:var(--signal)}
 .crumbs{color:var(--muted)}
@@ -515,7 +515,7 @@ footer.site-foot .wrap{max-width:1320px}
 .spine-help a[aria-current]{color:var(--ink)}
 .usesteps{counter-reset:u;list-style:none;padding:0;margin:0 0 14px}
 .usesteps li{counter-increment:u;position:relative;padding:10px 0 10px 44px;margin:0;max-width:none;border-bottom:1px solid var(--hair)}
-.usesteps li::before{content:counter(u);position:absolute;left:0;top:10px;width:28px;height:28px;border-radius:50%;background:var(--green-ink);color:var(--card);display:grid;place-items:center;font-weight:800;font-size:14px}
+.usesteps li::before{content:counter(u);content:counter(u) / "";position:absolute;left:0;top:10px;width:28px;height:28px;border-radius:50%;background:var(--green-ink);color:var(--card);display:grid;place-items:center;font-weight:800;font-size:14px}
 .words{margin:0}
 .words>div{padding:10px 0;border-bottom:1px solid var(--hair)}
 .words dt{font-weight:800;color:var(--accent)}
@@ -710,3 +710,62 @@ td .mini{display:block;float:none;width:max-content;margin:0 0 6px}
 @media(max-width:900px){.dl li{grid-template-columns:minmax(0,1fr)}.dl .fmt{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.dl .fmt .btn{display:flex;flex-direction:column;align-items:center;white-space:normal;line-height:1.25;padding:6px 4px;gap:2px;min-height:56px}.dl .fmt .btn small{margin:0}}
 address.contact{font-style:normal}
+
+/* The line under "What are you currently trying to do with AI?" spans the path boxes below it. */
+#start + p{max-width:none}
+
+/* Navigation boxes: the home page's "Explore the AIM Toolkit" and the Resources page. */
+.navboxes{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:640px){.navboxes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.navboxes li{position:relative;max-width:none;margin:0;border:1px solid var(--green);background:var(--green-soft);border-radius:16px;padding:18px 20px}
+.navboxes h2,.navboxes h3{font-size:20px;margin:0 0 6px}
+.navboxes a{color:var(--green-ink)}
+.navboxes a::after{content:"";position:absolute;inset:0;border-radius:16px}
+.navboxes p{margin:0;color:var(--ink)}
+.navboxes li:hover{box-shadow:0 8px 24px -16px rgba(60,40,30,.5)}
+.navboxes li:has(a:focus-visible){outline:3px solid var(--focus);outline-offset:2px}
+.navboxes a:focus-visible{outline:none}
+
+/* Document buttons wrap on narrow screens rather than widening the page. */
+.strip .btn{white-space:normal;flex-wrap:wrap}
+
+/* Text fills the main column, which is capped below at about 80 characters. */
+main .narrow,.howuse.about-wide .usesteps,main .checks{max-width:none}
+main p,main li,main dd,main .steps li,main .usesteps li,.oneminute>p,.about-wide p:not(.strip){max-width:none}
+main .strip,main .navboxes li,main .routes p,main .dl li,main .chips li,main .dmenu li,main .stepnav li{max-width:none}
+
+/* One content column: text, boxes and buttons share the same edges, up to 80
+   characters of text plus box padding. Pages with a contents list get room for
+   it beside the column. The AIM Diamond page, a picture beside its text, keeps
+   the full width. */
+.shell main .wrap{max-width:calc(80ch + 52px)}
+@media(min-width:900px){.shell main:has(.longread.has-toc) .wrap{max-width:calc(80ch + 52px + 288px)}}
+.shell main:has(.dxgrid) .wrap{max-width:none}
+
+/* Path steps as an accordion (built by aim.js; without it every step is open). */
+.step{display:flow-root}
+.step>h3 .step-toggle{all:unset;box-sizing:border-box;display:flex;align-items:center;width:100%;min-height:44px;cursor:pointer;font:inherit;color:inherit;border-radius:8px}
+.step>h3 .step-toggle:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.step>h3 .step-toggle:hover{text-decoration:underline}
+.step-toggle .chev{flex:none;margin-left:auto;padding-left:12px;box-sizing:content-box;transition:transform .15s}
+.step-toggle[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.step:not(.open){padding-bottom:16px}
+.acc-all{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+@media(prefers-reduced-motion:reduce){.step-toggle .chev{transition:none}}
+.steps-top{scroll-margin-top:16px}
+.mini.deco:hover{background:none}
+.mini .m-halo{fill:none;stroke:var(--card);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.mini .m-crack{fill:none;stroke:var(--signal);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+
+/* Document buttons: one row per document, the buttons in aligned columns, each
+   column as wide as its widest button. A list, not a layout table. */
+.docgrid{list-style:none;padding:0;margin:10px 0 16px;display:grid;grid-template-columns:repeat(2,max-content);gap:10px}
+.docgrid li{display:grid;grid-column:1/-1;grid-template-columns:subgrid;margin:0;max-width:none}
+.docgrid .btn{justify-content:flex-start;white-space:normal}
+/* On narrow screens, a row of buttons that would wrap becomes one column of
+   equal-width buttons. */
+@media(max-width:640px){
+  .docgrid,.docgrid li{grid-template-columns:minmax(0,1fr)}
+  main .strip{display:grid;grid-template-columns:minmax(0,1fr)}
+  main .strip .btn{justify-content:flex-start}
+}

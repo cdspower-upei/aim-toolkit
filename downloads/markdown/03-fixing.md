@@ -1,6 +1,6 @@
 ---
 title: Universal Design for AI-Mediated (AIM) Activities
-subtitle: Fixing: Barriers Encountered Where AI Exists
+subtitle: Fix: Barriers Encountered Where AI Exists
 orientation: portrait
 ---
 
@@ -14,15 +14,15 @@ Fixing properly means asking where the problem came from, and whether people hav
 
 **What it takes:** a 90-minute workshop using the fixing agenda in the Workshop Plan, with people from every position the problem reaches, and the Fixing Worksheet. The questions refer to "the technology", because AI is increasingly embedded in a huge variety of different systems we use every day.
 
-# Reporting a problem
+# Report a Problem
 
 Make it easy and safe to raise a problem. Anyone should be able to report one in more than one way, without saying anything about their health, disability or background, and without being treated as the problem. Write every problem down as a problem with the activity, not with a person.
 
-# The seven steps
+# Follow Seven Steps
 
 Each step points to the part of the Field Guide it uses. Each step has an example from both cases in this package: a student flagged by an AI-writing detector, and a client who received a decision built on a summary that left out a fact.
 
-## 1. Write down the problem as it was met
+## 1. Describe the problem, not the person
 
 Describe what happened, to whom, and what it cost them, in their terms. Leave out diagnoses, personal details, and guesses about the cause.
 
@@ -46,7 +46,7 @@ Find the edge or edges where the problem sits, and the level: Interaction, Actio
 
 *In public service:* deciding has become approving (question 3), clients cannot tell whether anyone attended to them (question 4), and direction has shifted: the summary frames each decision.
 
-*Field Guide:* "The six questions" and "Whose direction?"
+*Field Guide:* "Ask Six Questions" and "Ask Who Is Directing?"
 
 ## 4. Trace it upstream
 
@@ -74,7 +74,7 @@ Write down every proposed fix, including the obvious one, and test each against 
 
 *In public service:* "Send files with scanned documents to a manual-review queue" fails checks 3 and 6. "Link each point in a summary to its source page and list what the tool could not read, have the caseworker read what the decision turns on, reset the target to that pace, and name the caseworker on every letter" passes all six.
 
-*Field Guide:* "Before you adopt a fix" and "Four patterns to watch for".
+*Field Guide:* "Make Six Checks" and "Four patterns to watch for".
 
 ## 7. Name an owner, a date, and how you will know
 

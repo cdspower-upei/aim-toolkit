@@ -1,6 +1,6 @@
 ---
 title: Universal Design for AI-Mediated (AIM) Activities
-subtitle: The Approach Behind the Toolkit
+subtitle: Toolkit Origin and Approach
 ---
 
 # About this document
@@ -126,7 +126,7 @@ As an example, an AI description of an image, labelled as an AI description, is 
 
 # AIM Toolkit Overview
 
-The toolkit is organized around three paths, which correspond to the three situations described at the start of this document: *Planning*, for a team deciding whether and how to bring AI into an activity, or designing a tool or service around other people's activities; *Fixing*, for a team responding to a problem someone has met where AI is already in use; and *Participating*, for a person about to use AI in their own work, learning or play. The paths differ in where they start and what they produce, a decision and its terms, a fix and its owner, or a considered choice, but they draw on the same content. Two cases, feedback on student essays in a university course and decision letters in a public income-support office, are followed through all three paths in the practitioner materials.
+The toolkit is organized around three paths, which correspond to the three situations described at the start of this document: *Plan*, for a team deciding whether and how to bring AI into an activity, or designing a tool or service around other people's activities; *Fix*, for a team responding to a problem someone has met where AI is already in use; and *Participate*, for a person about to use AI in their own work, learning or play. The paths differ in where they start and what they produce, a decision and its terms, a fix and its owner, or a considered choice, but they draw on the same content. Two cases, feedback on student essays in a university course and decision letters in a public income-support office, are followed through all three paths in the practitioner materials.
 
 That shared content comprises two kinds of material, each with a distinct function.  It is deliberately small to be used by teams *in situ* when decisions have to be made quickly. It consists of a walkthrough with eight questions and six checks to evaluate designs or redesigns. 
 

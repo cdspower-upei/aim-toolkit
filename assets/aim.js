@@ -49,7 +49,19 @@
     };
     const intro = explorer.querySelector('#one-minute');
     const sel = explorer.querySelector('#partsel');
+    // "Read the Diamond in One Minute": the introduction, with no part chosen.
+    const openIntro = ({ focus = false } = {}) => {
+      if (!intro) return;
+      if (showAll) setAll(false);
+      for (const p of parts) p.hidden = true;
+      intro.hidden = false;
+      light('');
+      if (sel) sel.value = 'one-minute';
+      status.textContent = 'Showing: Read the Diamond in One Minute.';
+      if (focus) { intro.setAttribute('tabindex', '-1'); intro.focus({ preventScroll: true }); }
+    };
     const open = (id, { focus = false, scroll = true } = {}) => {
+      if (id === 'one-minute') { openIntro({ focus }); return; }
       const target = parts.find(p => p.id === id);
       if (!target) return;
       if (!showAll) { for (const p of parts) p.hidden = p !== target; if (intro) intro.hidden = true; }
@@ -94,7 +106,7 @@
     // says which part is showing.
     if (sel) {
       sel.closest('.dxsel').hidden = false;
-      sel.addEventListener('change', () => { if (!sel.value) return; history.replaceState(null, '', '#' + sel.value); open(sel.value, { scroll: !wide() }); });
+      sel.addEventListener('change', () => { if (!sel.value) return; history.replaceState(null, '', '#' + sel.value); if (sel.value === 'one-minute') openIntro(); else open(sel.value, { scroll: !wide() }); });
       const step = explorer.querySelector('.dxstep'); step.hidden = false;
       const curIdx = () => { const c = picks.find(p => p.getAttribute('aria-current') === 'true'); return c ? parts.findIndex(p => p.id === c.dataset.part) : -1; };
       const go = d => { const i = curIdx() + d; if (i < 0 || i >= parts.length) { status.textContent = d > 0 ? 'That was the last part.' : 'That was the first part.'; return; }
@@ -106,6 +118,7 @@
     if (walk) { walk.hidden = false; walk.addEventListener('click', () => { if (showAll) setAll(false); history.replaceState(null, '', '#' + parts[0].id); open(parts[0].id, { focus: true }); }); }
     const fromHash = () => {
       let id = decodeURIComponent(location.hash.slice(1));
+      if (id === 'one-minute') { openIntro(); return; }
       if (id && !parts.some(p => p.id === id) && id !== 'questions' && !/^check-\d$/.test(id) && document.getElementById(id)) { if (!picks.some(p => p.getAttribute('aria-current') === 'true')) { for (const p of parts) p.hidden = true; status.textContent = 'Choose a part to read about it.'; } return; }
       if (id === 'questions') { for (const p of parts) p.hidden = true; status.textContent = 'Choose a question to read about it.'; return; }
       if (/^check-\d$/.test(id)) id = 'checks';
@@ -118,7 +131,7 @@
   // Proposal B: from a step in a path to the Diamond and back. Links to the
   // Diamond inside a step carry ?from=<path>-<n>; the Diamond page then offers
   // one link back to that step. Nothing shows when the page is reached any other way.
-  const PATHS = { planning: ['Planning', 'step'], fixing: ['Fixing', 'step'], participating: ['Participating', 'question'] };
+  const PATHS = { planning: ['Plan', 'step'], fixing: ['Fix', 'step'], participating: ['Participate', 'question'] };
   const seg = (location.pathname.match(/\/(planning|fixing|participating)\/(?:index\.html)?$/) || [])[1];
   if (seg) {
     for (const a of document.querySelectorAll('main a[href*="diamond/"]')) {
@@ -187,5 +200,60 @@
     };
     window.addEventListener('hashchange', mark);
     mark();
+  }
+
+  // Path steps: each step folds up as an accordion (WAI-ARIA APG pattern: a
+  // button inside the step's heading, aria-expanded, aria-controls). Without
+  // this script every step stays open. A step opens when a link or the address
+  // points into it, and when the browser's find-in-page lands inside it.
+  const stepSecs = [...document.querySelectorAll('section.step')];
+  if (stepSecs.length) {
+    const until = 'onbeforematch' in document.body;
+    const setOpen = (sec, open) => {
+      const b = sec.querySelector('.step-toggle'), p = sec.querySelector('.step-panel');
+      b.setAttribute('aria-expanded', String(open));
+      if (open) p.removeAttribute('hidden'); else p.setAttribute('hidden', until ? 'until-found' : '');
+      sec.classList.toggle('open', open);
+    };
+    // One step open at a time: opening a step closes the others. "Open all
+    // steps" still opens every step, for reading or printing the whole path.
+    const only = sec => { for (const o of stepSecs) if (o !== sec) setOpen(o, false); setOpen(sec, true); };
+    for (const sec of stepSecs) {
+      const h = sec.querySelector('h3');
+      const panel = document.createElement('div');
+      panel.className = 'step-panel'; panel.id = sec.id + '-panel';
+      let n = h.nextSibling;
+      while (n) { const nx = n.nextSibling; panel.appendChild(n); n = nx; }
+      sec.appendChild(panel);
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'step-toggle'; b.setAttribute('aria-controls', panel.id);
+      while (h.firstChild) b.appendChild(h.firstChild);
+      b.insertAdjacentHTML('beforeend', '<svg class="chev" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+      h.appendChild(b);
+      b.addEventListener('click', () => {
+        const opening = b.getAttribute('aria-expanded') !== 'true';
+        // Keep the button where it is on screen while steps above it close.
+        const y = b.getBoundingClientRect().top;
+        if (opening) only(sec); else setOpen(sec, false);
+        window.scrollBy(0, b.getBoundingClientRect().top - y);
+      });
+      panel.addEventListener('beforematch', () => only(sec));
+      setOpen(sec, false);
+    }
+    const all = document.createElement('div');
+    all.className = 'acc-all';
+    all.innerHTML = '<button type="button" class="btn" data-open="1">Open all steps</button><button type="button" class="btn" data-open="0">Close all steps</button>';
+    for (const b of all.querySelectorAll('button')) b.addEventListener('click', () => { for (const sec of stepSecs) setOpen(sec, b.dataset.open === '1'); });
+    const top = document.getElementById('steps-list');
+    if (top) top.append(all); else stepSecs[0].before(all);
+    const openFor = id => { const t = id && document.getElementById(id); const sec = t && t.closest('section.step'); if (sec) only(sec); return sec; };
+    // Links to a step: open it before the browser scrolls to it.
+    document.addEventListener('click', e => {
+      const a = e.target.closest('a[href*="#"]'); if (!a || a.pathname !== location.pathname) return;
+      openFor(decodeURIComponent(a.hash.slice(1)));
+    }, true);
+    window.addEventListener('hashchange', () => openFor(decodeURIComponent(location.hash.slice(1))));
+    const first = openFor(decodeURIComponent(location.hash.slice(1)));
+    if (first) first.scrollIntoView();
   }
 })();
