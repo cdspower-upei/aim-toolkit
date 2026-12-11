@@ -17,19 +17,19 @@ The toolkit is organized around three uses. Each has its own short guide, and al
 <!-- cols: L{3.0cm}YY -->
 | Path | When to use it | What you will have at the end |
 |---|---|---|
-| **Planning** | Your team is deciding whether, and how, to bring AI into an activity, or is designing an AI tool or service around other people's activities. | A decision, the terms of use, and when to look again. |
-| **Fixing** | Someone has run into a problem in an activity where AI is already in use. | A fix that passes the six checks, an owner, a date, and a way to know it worked. |
-| **Participating** | You are about to use AI in your own work, learning or play. | A choice to go ahead, change how you use it, or take it to your team. |
+| **Plan** | Your team is deciding whether, and how, to bring AI into an activity, or is designing an AI tool or service around other people's activities. | A decision, the terms of use, and when to look again. |
+| **Fix** | Someone has run into a problem in an activity where AI is already in use. | A fix that passes the six checks, an owner, a date, and a way to know it worked. |
+| **Participate** | You are about to use AI in your own work, learning or play. | A choice to go ahead, change how you use it, or take it to your team. |
 
 **What is in this package:**
 
 - **Field Guide** (this document): why human direction matters, the AIM Diamond, the questions and the checks.
-- **Planning**, **Fixing** and **Participating**: a short guide for each path.
+- **Plan**, **Fix** and **Participate**: a short guide for each path.
 - **Planning Worksheet** and **Fixing Worksheet**: the forms a team fills in, one copy for each person the technology affects.
 - **Workshop Plan**: a 90-minute session for a team, with a planning agenda and a fixing agenda.
 - **AIM Diamond Poster**: the diagram on one page, for walls, slides, and meetings.
 - **Cases**: two activities, feedback on student essays and decision letters in a public service, each followed through all three paths.
-- **The Approach Behind the Toolkit**: for readers who want the ideas, the foundations, and the open questions. You can use this toolkit without reading it in detail, but it explains some of the key ideas, including the Activity Diamond from which this toolkit gets its name.
+- **Toolkit Origin and Approach**: for readers who want the ideas, the foundations, and the open questions. You can use this toolkit without reading it in detail, but it explains some of the key ideas, including the Activity Diamond from which this toolkit gets its name.
 
 Each piece comes as an accessible PDF, as an accessible Word document you can edit and fill in, and as a Markdown file. Should you run into any accessibility problems, please reach out to cdspower@upei.ca to see if we can find a solution together.
 
@@ -37,21 +37,45 @@ Each piece comes as an accessible PDF, as an accessible Word document you can ed
 
 # Three ideas behind the toolkit
 
-**Keep people directing the core of the activity.** Every activity has a core, the part people came for, and supporting tasks that just get it done. Keeping that direction is how people go on learning, growing, and finding meaning in what they do.
+**Keep people directing the core of the activity:** Every activity has a core, the part people came for, and supporting tasks that just get it done. Keeping that direction is how people go on learning, growing, and finding meaning in what they do.
 
-**Look at the activity, not the tool.** People don't "use an AI assistant". They write a report, mark an assignment, or answer a client. A technology is used well when the *activity* still works for everyone who takes part in it, including the people who receive what it produces. Looking at the activity also means you do not start from scratch: most of the barriers people meet with AI are ones that accessibility and design have known about for decades, often made worse when AI intensifies or augments those barriers.
+**Look at the activity, not the tool:** People don't "use an AI assistant". They write a report, mark an assignment, or answer a client. A technology is used well when the *activity* still works for everyone who takes part in it, including the people who receive what it produces. Looking at the activity also means you do not start from scratch: most of the barriers people meet with AI are ones that accessibility and design have known about for decades, often made worse when AI intensifies or augments those barriers.
 
-**Fix things for everyone, without sorting people.** A fix that only works once someone has said what kind of person they are, or that makes their path visible to others, or that treats them as the one who needs help, creates new problems. The best fixes are built into the activity for everyone from the start.
+**Fix things for everyone, without sorting people:** A fix that only works once someone has said what kind of person they are, or that makes their path visible to others, or that treats them as the one who needs help, creates new problems. The best fixes are built into the activity for everyone from the start.
 
-# Whose direction?
+# Ask Who Is Directing?
 
-This is the central question of the toolkit, and it sits at the centre of the AIM Diamond. It asks whose direction the actions follow, not whose hands perform them. **A technology supports a person when they act through it, and undermines them when it acts in their place.** The effort it saves is not the measure of support.
+This is the central question of the toolkit, and it sits at the centre of the AIM Diamond. It asks whose direction the actions follow, not whose hands perform them: the human, the AI, or a mixture of both. **A technology supports a person when they act through it, and undermines them when it acts in their place.** The effort it saves is not the measure of support.
+
+<!-- not-on-site -->
 
 The question is older than AI. A person who wants to send a letter can ask a scribe to write it. If the scribe writes down the sender's words, the scribe takes on a supporting task and the letter follows the sender's direction. If the scribe writes the letter their own way, the scribe has taken over the core, and the letter follows the scribe's direction. Nothing in that depends on whether the scribe is a person or an AI.
 
 ![The scribe: acting through a person or in their place. Two rows show the same activity, a sender writing a letter with a scribe. In the top row, the scribe acts through the sender: the sender says the words, the scribe writes them down, and the letter carries the sender's words. Whose direction? The sender's. In the bottom row, the scribe acts in the sender's place: the sender gives the gist, the scribe writes it their own way, and the letter carries the scribe's words. Whose direction? The scribe's. The scribe can be a person or an AI; what matters is whose direction the letter follows.](../figures/scribe.png)
 
 *Figure 1. The scribe: acting through a person, or in their place.*
+
+<!-- end not-on-site -->
+
+## Find the Core of the Pursuit
+
+Every activity has a **core**, the part the pursuit exists to do or to build, and **supporting tasks**, the steps that just get it done. 
+
+<!-- not-on-site -->
+
+In an essay marked on its argument, spelling is a supporting task and building the argument is the core of the pursuit.
+
+Handing over supporting tasks leaves the person directing. Handing over the core of the pursuit replaces them. **For their own pursuits, people decide what the core is. In institutional activities, the people who set the rules should say what it is**, describing what the activity is meant to build, not which kinds of people may use which tools. Then anyone can hand over everything else without having to ask.
+
+**The same feature can be a supporting task in one activity and the core in another:** Suggested wording is a supporting task in that essay. In a letter a caseworker writes to explain a decision to a client, the wording is often the core, because it carries the writer's judgment and their relationship with the client. Generated text in a flattened register does not sound like them, and gets edited, retyped, or set aside. If it is not, the client may feel their needs were ignored, or wonder whether anyone read their case.
+
+<!-- end not-on-site -->
+
+**Look for:**
+
+- What is the core of the pursuit: the part the activity exists to do or build?
+- Who said what the core is?
+
 
 ## Whose activity is it?
 
@@ -62,7 +86,11 @@ A technology rarely affects only the person using it. Before you ask whose direc
 - the people whose information goes into it;
 - the people whose work changes because of it.
 
-**Take the AIM Walk once for each of them.** An AI that makes an instructor's feedback faster may make a student's feedback less useful. Both are part of the same decision.
+<!-- not-on-site -->
+
+**Take the AIM Walk once for each of them:** An AI that makes an instructor's feedback faster may make a student's feedback less useful. Both are part of the same decision.
+
+<!-- end not-on-site -->
 
 ## How much is handed over
 
@@ -74,7 +102,7 @@ A technology rarely affects only the person using it. Before you ask whose direc
 | Higher | Makes the decision; is tasked with reviewing in full; is said to be accountable | Produces output that shapes decisions about other people | Unclear: the technology frames the person's judgment and acts on someone else |
 | Highest | Sets limits in advance; supervises | Starts and completes steps without case-by-case approval | The technology's, in the person's place |
 
-**The same question applies to people.** Assistants, family members, managers, and institutions can act through a person or in their place, just as a technology can.
+**The same question applies to other people:** Assistants, family members, managers, institutions, and more can act through a person or in their place, just as a technology can.
 
 Then ask from the other side: **can the people the technology acts on respond to it and direct what happens to them, or is it decided for them?** Do they get a say in the rules, can they choose the defaults, and can they refuse? Also note how the technology came to be used: chosen, required, or switched on by default. And ask **who decided who directs**: the rules, requirements, and defaults that hand an action over were made by someone, which leads to Pre-Activity.
 
@@ -84,25 +112,15 @@ Then ask from the other side: **can the people the technology acts on respond to
 - Do they still do the part they care about, or has someone or something taken it over?
 - As the technology acts more on its own, are there points where decisions can be reviewed and reversed?
 
+<!-- not-on-site -->
+
 **In education:** Sam took up teaching to help students learn to write well and construct a good persuasive argument, and writing feedback is where that happens. If a tool drafts the comments and Sam approves them, feedback goes back on time, but the part Sam cares about now follows the tool's direction.
 
-## The core of the pursuit and supporting tasks
+<!-- end not-on-site -->
 
-Every activity has a **core**, the part the pursuit exists to do or to build, and **supporting tasks**, the steps that just get it done. In an essay marked on its argument, spelling is a supporting task and building the argument is the core of the pursuit.
+# Walk the AIM Diamond
 
-Handing over supporting tasks leaves the person directing. Handing over the core of the pursuit replaces them. **For their own pursuits, people decide what the core is. In institutional activities, the people who set the rules should say what it is**, describing what the activity is meant to build, not which kinds of people may use which tools. Then anyone can hand over everything else without having to ask.
-
-**The same feature can be a supporting task in one activity and the core in another.** Suggested wording is a supporting task in that essay. In a letter a caseworker writes to explain a decision to a client, the wording is often the core, because it carries the writer's judgment and their relationship with the client. Generated text in a flattened register does not sound like them, and gets edited, retyped, or set aside. If it is not, the client may feel their needs were ignored, or wonder whether anyone read their case.
-
-**Look for:**
-
-- What is the core of the pursuit: the part the activity exists to do or build?
-- Who said what the core is?
-
-
-# The AIM Diamond
-
-The AIM Diamond is a simple model of any activity a person takes part in. It has four corners.
+The AIM Diamond is a model of any activity a person takes part in. It has four corners.
 
 <!-- cols: L{3.3cm}YL{4.6cm} -->
 | Corner | What it means | With technology, ask |
@@ -112,7 +130,9 @@ The AIM Diamond is a simple model of any activity a person takes part in. It has
 | **Tools, Rules and Setting** | What the activity is carried out with, under, and in: tools and content, including AI; written rules and conditions of use; and the built and natural setting. What people made, people can change. | **AI and other technology sit here!** It is a tool, even when it talks, advises, or decides: someone chose it, someone set its rules, and someone answers for what it does. |
 | **Community, Roles and Norms** | Who the activity is carried out among, who does what, and what is expected: colleagues, clients, helpers, and institutions; who chooses, does, checks, and answers for each part; and the attitudes and unwritten rules people carry. | Who chose the technology, who checks it, who is affected by it, and which jobs does it now do that people used to do? |
 
-**The top and bottom corners mirror each other:** tools and community are what and who surround the activity; setting and roles are where it happens and who does what; rules and norms are what is expected, written down or not. A policy requiring people to disclose AI use is a rule. The suspicion that falls on people who use AI is a norm. Many of the barriers to activities this guide looks for sit between the two.
+**The top and bottom corners mirror each other:** tools and community are what and who surround the activity; setting and roles are where it happens and who does what; rules and norms are what is expected, written down or not.
+
+<!-- not-on-site -->
 
 Three more ideas help in reading any activity. They are not drawn on the question diagram, but the questions keep coming back to them:
 
@@ -120,15 +140,19 @@ Three more ideas help in reading any activity. They are not drawn on the questio
 - **Outcomes:** what the activity actually produces, which may or may not be what the pursuit intended.
 - **Experiences:** how taking part feels, whether positive feelings of engagement or negative feelings of alienation.
 
-**Outcomes and experiences shape volition next time.** What an activity produces, and how it feels, today shape whether, and how, the person comes back tomorrow. This is why Post-Activity asks how the activity felt, and why the AIM Walk is taken again when things change.
+**Outcomes and experiences shape whether people want to participate next time:** What an activity produces, and how it feels, today shape whether, and how, the person comes back tomorrow. This is why Post-Activity asks how the activity felt, and why the AIM Walk is taken again when things change.
 
-Each pair of corners is joined by an edge, and each of the six edges asks one question. The edges fall into three levels, which people usually meet in this order:
+<!-- end not-on-site -->
+
+Each pair of corners is joined by an edge, and each of the six edges asks one question. 
+
+The edges fall into three levels, which people usually meet in this order:
 
 - **Interaction:** can the person reach and use the tools, including the technology, at all?
 - **Action:** can they act toward the aims they set, doing what their pursuit calls for, themselves, at a pace that fits them?
 - **Participation:** can they take those actions on their own terms, as an equal among others, with an experience that makes them want to keep going?
 
-**A fix at one level that creates a problem at a higher level has not worked.** For example, an AI writing aid solves a drafting problem, and then a rule requiring everyone to disclose AI use exposes the people who rely on it. The barrier has moved, and the activity is still closed to them.
+**A fix at one level that creates a problem at a higher level has not worked:** For example, an AI writing aid solves a drafting problem, and then a rule requiring everyone to disclose AI use exposes the people who rely on it. The barrier has moved, and the activity is still closed to them.
 
 ![The AIM Diamond. Four corners: Person on the left; Tools, Rules and Setting at the top (tools, content, written rules, conditions of use, the built and natural setting), where technology sits; Pursuit on the right (the endeavour, its purpose, its meaning, its intended results); Community, Roles and Norms at the bottom (colleagues, clients, helpers, institutions, who does what, attitudes and unwritten rules). Six numbered edges join the corners, each with an arrow at both ends, and each carries a question: 1 Can the person interact with the technology? 2 Can the person act toward their pursuit? 3 Can the person engage with the authentic activity? 4 Can the person participate without stigma? 5 Can the person see themselves in the activity? 6 Can the person participate on equitable terms? At the centre: Whose direction? Above: Start, whose activity is this? Below: Pre-Activity, who made the tools and rules, and did the people affected have a say? Post-Activity, what will this leave people with, and what will a fix knock on to? Line styles show the level: solid for Interaction, dashed for Action, dash-dot for Participation.](../figures/diamond-questions.png)
 
@@ -138,13 +162,13 @@ Each pair of corners is joined by an edge, and each of the six edges asks one qu
 
 AI is an unusual tool. It can do three different things in an activity, and each one causes a different kind of barrier:
 
-- **It helps or hinders the doing.** Like any tool, it can open an activity up, by drafting, describing, translating, or summarizing, or close it off, when a person cannot use it or direct it. These barriers appear at Interaction and Action, on edges 1 and 2.
-- **It can take over the part that matters.** It drafts, reviews, triages, tutors, or acts on systems, sometimes in judgment over other people, and the person ends up checking instead of doing, sometimes without noticing. The activity still gets done, but no longer follows the person's direction. These barriers appear on edge 3 and at the centre, in the question of whose direction.
-- **It carries rules.** It sorts people into categories, refuses some requests, enforces policies, and repeats the patterns in its training data. Those rules were made by someone else, often far from the activity, so these barriers appear at Participation and in Pre-Activity.
+- **It helps or hinders the doing:** Like any tool, it can open an activity up, by drafting, describing, translating, or summarizing, or close it off, when a person cannot use it or direct it. These barriers appear at Interaction and Action, on edges 1 and 2.
+- **It can take over the part that matters:** It drafts, reviews, triages, tutors, or acts on systems, sometimes in judgment over other people, and the person ends up checking instead of doing, sometimes without noticing. The activity still gets done, but no longer follows the person's direction. These barriers appear on edge 3 and at the centre, in the question of whose direction.
+- **It carries rules:** It sorts people into categories, refuses some requests, enforces policies, and repeats the patterns in its training data. Those rules were made by someone else, often far from the activity, so these barriers appear at Participation and in Pre-Activity.
 
 Different kinds of AI lean on different functions. Systems that classify, detect, score, or recommend mostly carry rules. Systems that generate text, images, or code mostly help or hinder the doing, and also change what counts as the person's own work. Agents that act on systems and people are the most likely to take over the part that matters. AI used as assistive technology, such as captioning, image description, or writing support, helps with the doing and then often runs into the rules that others write about AI. Many of the most serious barriers are found there.
 
-# The six questions
+# Ask Six Questions
 
 Each question has things to look for, and examples from the two cases in this package, one in education and one in public service. The Cases document follows both activities through all three paths.
 
@@ -160,9 +184,13 @@ Each question has things to look for, and examples from the two cases in this pa
 - Does it work with the tools people already rely on, such as screen readers, dictation, or switch access?
 - Does it work without constant correcting and checking?
 
+<!-- not-on-site -->
+
 **In education:** the tool's comments arrive as one long block at the end of the essay, not beside the sentences they refer to. Alex, reading on a phone, cannot tell which comment goes with which paragraph, and Sam has to move each comment by hand.
 
 **In public service:** the drafted decision letters come out as scanned-style PDFs that disabled clients who use screen readers cannot read.
+
+<!-- end not-on-site -->
 
 ## 2. Can the person act toward their pursuit?
 
@@ -174,9 +202,13 @@ Each question has things to look for, and examples from the two cases in this pa
 - Can the person work at a pace that fits them, or has the technology reset the pace expected of everyone?
 - Does the activity keep and build the skills it depends on?
 
+<!-- not-on-site -->
+
 **In education:** since the introduction of the AI tool in other classes, Sam's students now expect feedback in three days. Sam's careful comments on the essays that most need them take longer than that, so they get written late at night.
 
 **In public service:** the office's target is 60 files a day, the tool's pace, not the pace of reading a file.
+
+<!-- end not-on-site -->
 
 ## 3. Can the person engage with the authentic activity?
 
@@ -191,9 +223,13 @@ Each question has things to look for, and examples from the two cases in this pa
 - Does it show where each part came from: written by a person, carried over unchanged from a source, converted from another form, or inferred by the model?
 - Is the technology anyone's *only* way to reach the material? If so, the duty to check rests with whoever made and deployed it, not with that person.
 
+<!-- not-on-site -->
+
 **In education:** the tool comments on a summary of each essay, not the essay itself. It misses that Alex's argument turns on a counterexample in the last paragraph, and praises a point the essay never makes. Sam, with 300 essays to approve, now checks comments instead of reading essays, and has no time to catch it. The feedback is fluent and wrong.
 
 **In public service:** the summary of Jordan's file says Jordan has no children at home, because the custody agreement is a scanned document the tool cannot read. The letter is clear, polite, and wrong. At 60 files a day, Kiran is approving decisions, not making them.
+
+<!-- end not-on-site -->
 
 **When there is nothing to check against:** checking needs a second, independent way to reach the material. A sighted reader can glance at an image to check its description; a blind reader for whom the description is the only way in cannot. Asking the same AI whether it was right is no check. From best to worst, the outcomes run: faithful content; content that shows how it was produced, so the person knows how far to rely on it; no content at all; and content that is wrong but looks right, which gives the person no reason to doubt it. An image description labelled as AI-generated is better than none, if the person has time to act on the label and the stakes are low. The same description presented as fact is worse than none.
 
@@ -209,9 +245,13 @@ Each question has things to look for, and examples from the two cases in this pa
 - Does the technology, or do the people around it, repeat stereotypes or pity?
 - Do the people on the receiving end know whether a person attended to them?
 
+<!-- not-on-site -->
+
 **In education:** Alex gets polished comments and cannot tell whether Sam read the essay at all. The course also runs an AI-writing detector, which flags Alex's essay because of the grammar tool Alex drafts with, and Alex is asked to explain.
 
 **In public service:** Jordan receives a clear letter and cannot tell whether anyone read the file. When Jordan calls, no one can say who did.
+
+<!-- end not-on-site -->
 
 ## 5. Can the person see themselves in the activity?
 
@@ -223,9 +263,13 @@ Each question has things to look for, and examples from the two cases in this pa
 - Do automated judgments repeat past patterns of who was served well and who was not?
 - Do people who use the technology and people who don't still take part together, towards the same outcomes?
 
+<!-- not-on-site -->
+
 **In education:** the tool's idea of a strong essay follows one style of argument, and its comments mark down essays that build a case through a story or a worked example, a style many students bring from home. It also misspells names not written in the Latin alphabet. Students who ask Sam for feedback without the tool are moved to a separate, slower path of needing to be marked solely by hand.
 
 **In public service:** the letter templates assume two parents at one address, and names written in the Latin alphabet. The images the tool generates for the office's information leaflets rarely show disabled people, or show them only as stereotypes.
+
+<!-- end not-on-site -->
 
 ## 6. Can the person participate on equitable terms?
 
@@ -241,9 +285,13 @@ Each question has things to look for, and examples from the two cases in this pa
 
 Exceptions and categories usually appear when the core of the pursuit was never stated as what the activity builds. "Students with an accommodation may use an AI assistant" sorts people; "the essay will be judged on the accuracy and clarity of its argument, and any tool may be used for drafting and formatting" does not. Restate the core, not only the exception process.
 
+<!-- not-on-site -->
+
 **In education:** course policy says only students with an approved accommodation may use AI, and every use must be logged. Alex has to ask for an exception each term to keep using a grammar tool. Instructors' use of the feedback tool is counted and reported to the department.
 
 **In public service:** the vendor's triage sends unusual files to a slower queue, and each caseworker's use of the tool is reported to supervisors.
+
+<!-- end not-on-site -->
 
 # Around the AIM Diamond
 
@@ -258,9 +306,13 @@ Many barriers are built somewhere else, by vendors, by the people who write tech
 - If something is wrong, who can actually change it?
 - What information goes into the technology, and whose is it?
 
+<!-- not-on-site -->
+
 **In education:** the university chose the feedback tool and the AI policy centrally. No instructors or students on the course were involved, and no one checked how the comments read on a phone. Student essays now go to an outside vendor.
 
 **In public service:** the ministry chose the tool with no caseworkers or clients involved. The tool cannot read scanned documents, and no one told the caseworkers.
+
+<!-- end not-on-site -->
 
 ## Post-Activity: what will this leave people with?
 
@@ -272,11 +324,15 @@ Many barriers are built somewhere else, by vendors, by the people who write tech
 - What happens when a *person* changes, for example after an illness or injury?
 - Has a fix created a new problem somewhere else on the AIM Diamond?
 
+<!-- not-on-site -->
+
 **In education:** students learn to write for what the tool rewards. Teaching assistants never learn to write feedback themselves. When the vendor updates the model mid-term, the comments change tone overnight, and there is no plan if the licence ends.
 
 **In public service:** new caseworkers may never learn to read a file, and clients stop trusting what the office tells them.
 
-# Before you adopt a fix
+<!-- end not-on-site -->
+
+# Make Six Checks
 
 Test every fix against these six checks, including the decision to introduce the technology itself. A fix that fails one of them will probably create a new problem on another edge.
 
@@ -287,7 +343,11 @@ Test every fix against these six checks, including the decision to introduce the
 5. Was it **planned for everyone**, before anyone had to ask?
 6. Does every path lead to the **same pursuit, the same people, and the same outcomes**?
 
+<!-- not-on-site -->
+
 **In education:** "let students with accommodations use AI" fails checks 1, 2, and 3. "State that essays are judged on the accuracy and clarity of their argument and that any tool may be used for drafting and formatting, put comments beside the sentences they refer to, have the tool mark which comments it drafted, set the deadline at the pace of careful reading, and drop the usage log" passes all six, and it helps every student and every instructor.
+
+<!-- end not-on-site -->
 
 ## Four patterns to watch for
 
@@ -301,14 +361,14 @@ AI makes these checks more urgent, because it records, infers, and sorts at scal
 
 # What this toolkit is not
 
-- **It is not a case for AI everywhere.** It helps a team decide whether, and how, to bring AI into an activity.
-- **It is not a case against AI.** For many people AI opens activities that were closed to them. The toolkit's concern is that those openings stay open, and that the rules written around AI do not close them again.
-- **It is not only about disability.** It draws on accessibility, inclusive design, and nonclusive design, and many examples come from there, but it applies to anyone who may meet barriers in an activity changed by AI or another technology.
-- **It is not a compliance checklist.** It does not replace law, accessibility standards, privacy obligations, or institutional policy. It shows what those do not cover: how well the activity works for the people in it.
+- **It is not a case for AI everywhere:** It helps a team decide whether, and how, to bring AI into an activity.
+- **It is not a case against AI:** For many people AI opens activities that were closed to them. The toolkit's concern is that those openings stay open, and that the rules written around AI do not close them again.
+- **It is not only about disability:** It draws on accessibility, inclusive design, and nonclusive design, and many examples come from there, but it applies to anyone who may meet barriers in an activity changed by AI or another technology.
+- **It is not a compliance checklist:** It does not replace law, accessibility standards, privacy obligations, or institutional policy. It shows what those do not cover: how well the activity works for the people in it.
 
 # Learn more
 
-The AIM Diamond is built on the Activity Diamond, which comes from Hedvall (2009) and was extended to technology-mediated activities by Power (2027); the AIM Diamond is a simplified version of that extension. Both draw on activity theory, which studies how people's activities are shaped by the tools, rules, and communities around them (Engeström, 1987). The approach of fixing things for everyone without sorting people comes from nonclusive design (Hedvall et al., 2022). *The Approach Behind the Toolkit*, part of this package, explains the ideas in more depth and gives the full list of sources.
+The AIM Diamond is built on the Activity Diamond, which comes from Hedvall (2009) and was extended to technology-mediated activities by Power (2027); the AIM Diamond is a simplified version of that extension. Both draw on activity theory, which studies how people's activities are shaped by the tools, rules, and communities around them (Engeström, 1987). The approach of fixing things for everyone without sorting people comes from nonclusive design (Hedvall et al., 2022). *Toolkit Origin and Approach*, part of this package, explains the ideas in more depth and gives the full list of sources.
 
 - Engeström, Y. (1987). *Learning by Expanding: An Activity-Theoretical Approach to Developmental Research*. Orienta-Konsultit. (2nd ed., Cambridge University Press, 2015, https://doi.org/10.1017/CBO9781139814744)
 - Hedvall, P.-O. (2009). *The Activity Diamond: Modeling an Enhanced Accessibility* (Doctoral thesis). Lund University.

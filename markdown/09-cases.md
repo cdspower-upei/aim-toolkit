@@ -14,15 +14,15 @@ A university course on argument and evidence has 300 students, who write four es
 
 The department is considering an AI tool that drafts feedback on each essay from the marking rubric, so that feedback comes back within a week.
 
-**The core of the pursuit.** For students, the core is building an argument: a claim, the evidence for it, and the reasoning that connects them. Spelling, grammar and formatting are supporting tasks. For Sam, the core is reading what each student argued and telling them, in Sam's own words, how to make it stronger. Returning comments on time is a supporting task.
+**The core of the pursuit:** For students, the core is building an argument: a claim, the evidence for it, and the reasoning that connects them. Spelling, grammar and formatting are supporting tasks. For Sam, the core is reading what each student argued and telling them, in Sam's own words, how to make it stronger. Returning comments on time is a supporting task.
 
-## Planning: should the feedback tool come in, and on what terms?
+## Plan: should the feedback tool come in, and on what terms?
 
 **Whose activity is it?** Sam and the teaching assistants who write feedback; the students who receive it; the students whose essays would go into the tool; and the department, which sets the turnaround time.
 
 **Whose direction?** If the tool drafts every comment and Sam approves them, the tool produces output that shapes judgments about students, and Sam's role moves from writing feedback to checking it. That is a higher level of concern. The feedback would still go back on time, but the part Sam came to teaching for would follow the tool's direction. The students would not be able to direct what happens to their essays either: no one asked them, and there is no way to opt out.
 
-**Walking the AIM Diamond, as a forecast:**
+**Walk the AIM Diamond as a forecast:**
 
 - **1. Interact:** the tool puts its comments in one block at the end of the essay, not beside the sentences they refer to. Students reading on a phone could not tell which comment goes with which paragraph.
 - **2. Act:** once the tool is in use, the department is likely to expect feedback at the tool's pace, which leaves Sam's careful comments for late at night.
@@ -43,21 +43,21 @@ The department is considering an AI tool that drafts feedback on each essay from
 
 **Walk it again when** the vendor changes the model, the department changes the turnaround time, or the tool is proposed for marking.
 
-## Fixing: a student flagged by a detector
+## Fix: a student flagged by a detector
 
 A year later, the department has also adopted an AI-writing detector and a policy: only students with an approved accommodation may use AI tools, and every use must be logged. The detector flags Alex's essay, because of the grammar tool Alex drafts with, and Alex is asked to explain how the essay was written. Alex does not have an accommodation and has to ask for an exception to keep using the grammar tool.
 
-**The problem as it was met:** a student was flagged and questioned because of a writing tool, and now has to ask each term for permission to keep using it. It is written down as a problem with the policy and the detector, not with Alex.
+**Describe the problem, not the person:** a student was flagged and questioned because of a writing tool, and now has to ask each term for permission to keep using it. It is written down as a problem with the policy and the detector, not with Alex.
 
 **Whose activity is it?** Alex's; every student who writes in a second language or with writing support; the students who have accommodations, whose use is now logged; and the instructors who have to act on the detector's flags.
 
-**Placing it on the AIM Diamond.** The detector turns a difference in writing into suspicion (4, without stigma). The accommodation rule sorts students into kinds before they can use a tool, and the log records how they worked (6, equitable terms). Direction has not shifted: Alex builds the argument, and the grammar tool works on wording, which is a supporting task.
+**Place it on the AIM Diamond:** The detector turns a difference in writing into suspicion (4, without stigma). The accommodation rule sorts students into kinds before they can use a tool, and the log records how they worked (6, equitable terms). Direction has not shifted: Alex builds the argument, and the grammar tool works on wording, which is a supporting task.
 
-**Tracing it upstream.** The policy and the detector came from an academic committee responding to instructors struggling with AI in their classrooms. There were no students on the committee, and no one tested the detector on writing by second-language students. The syllabus echoes the policy, saying who may use tools instead of saying what the essay is meant to show.
+**Trace it upstream:** The policy and the detector came from an academic committee responding to instructors struggling with AI in their classrooms. There were no students on the committee, and no one tested the detector on writing by second-language students. The syllabus echoes the policy, saying who may use tools instead of saying what the essay is meant to show.
 
-**A moved barrier.** The grammar tool opened the activity to Alex at the level of Action. The policy and the detector closed it again at the level of Participation.
+**A moved barrier:** The grammar tool opened the activity to Alex at the level of Action. The policy and the detector closed it again at the level of Participation.
 
-**Testing the fixes:**
+**Test the fixes:**
 
 | Proposed fix | Result against the six checks |
 |---|---|
@@ -65,9 +65,9 @@ A year later, the department has also adopted an AI-writing detector and a polic
 | Lower the detector's threshold for second-language students | Fails 1, 2 and 3 for the same reasons, and keeps the detector. |
 | State that essays are judged on the accuracy and clarity of their argument, and that any tool may be used for drafting, wording and formatting. Drop the detector and the log. Where an instructor has doubts about a piece of work, talk with the student about the argument, the same way for everyone. | Passes all six. It also removes the need for an exception process. |
 
-**Owner and follow-up.** The course coordinator owns the course statement and takes the detector and the log to the academic committee, with a date for an answer before next term. The team will know it is fixed when no student has to ask permission to use a writing tool, and no one is questioned because of one.
+**Owner and follow-up:** The course coordinator owns the course statement and takes the detector and the log to the academic committee, with a date for an answer before next term. The team will know it is fixed when no student has to ask permission to use a writing tool, and no one is questioned because of one.
 
-## Participating: Alex's own use
+## Participate: Alex's own use
 
 Alex is writing the third essay of the term. Before using AI, Alex works through the five questions.
 
@@ -87,15 +87,15 @@ A regional income-support office decides on applications for support and writes 
 
 The office has a backlog of several months. The ministry wants to bring in an AI tool that summarizes each case file and drafts the decision letter for the caseworker to approve.
 
-**The core of the pursuit.** For caseworkers, the core is understanding each person's circumstances, making a fair decision, and explaining it in words the person can follow and act on. Gathering records, formatting letters and booking appointments are supporting tasks. For clients, the core is getting the support they are entitled to, and being heard by the person who decides.
+**The core of the pursuit:** For caseworkers, the core is understanding each person's circumstances, making a fair decision, and explaining it in words the person can follow and act on. Gathering records, formatting letters and booking appointments are supporting tasks. For clients, the core is getting the support they are entitled to, and being heard by the person who decides.
 
-## Planning: should the tool come in, and on what terms?
+## Plan: should the tool come in, and on what terms?
 
 **Whose activity is it?** The caseworkers; the clients who receive the letters; the clients whose files go into the tool; the supervisors who set targets; and the appeals officers who review decisions.
 
 **Whose direction?** A summary that the caseworker decides from frames the caseworker's judgment, and the decision acts on someone else. A drafted letter puts the explanation in the tool's words. Both are a higher level of concern. The clients have no say in any of it, and no way to ask for a person to read their file.
 
-**Walking the AIM Diamond, as a forecast:**
+**Walk the AIM Diamond as a forecast:**
 
 - **1. Interact:** the drafted letters come out as scanned-style PDFs that disabled clients who use screen readers cannot read.
 - **2. Act:** the ministry's business case counts on caseworkers clearing 60 files a day, the tool's pace, not the pace of reading a file.
@@ -117,21 +117,21 @@ The office has a backlog of several months. The ministry wants to bring in an AI
 
 **Walk it again when** the tool is proposed for making decisions, the eligibility rules change, or the vendor changes the model.
 
-## Fixing: a decision built on a summary that left out a fact
+## Fix: a decision built on a summary that left out a fact
 
 The office brought the tool in, but the ministry kept the target of 60 files a day. Jordan's application is turned down. The summary said Jordan has no children living at home, because the custody agreement in Jordan's file is a scanned document the tool could not read. The letter is clear and polite. When Jordan calls, no one can say who read the file, and Jordan is told to ask for a review through an online form within 30 days.
 
-**The problem as it was met:** a client received a wrong decision, based on a summary that left out a fact in their file, and could not tell whether a person had read it. It is written down as a problem with how decisions are made, not with Kiran or with Jordan.
+**Describe the problem, not the person:** a client received a wrong decision, based on a summary that left out a fact in their file, and could not tell whether a person had read it. It is written down as a problem with how decisions are made, not with Kiran or with Jordan.
 
 **Whose activity is it?** Jordan's, and the children's; every client whose file holds scanned documents; the caseworkers, who answer for decisions they had no time to check; and the appeals officers, who now see more reviews.
 
-**Placing it on the AIM Diamond.** Deciding has become approving (3, authentic activity), and the client cannot tell whether a person attended to them (4, without stigma). The target sets the pace (2, act toward their pursuit). Direction has shifted: the summary frames each decision, and the caseworker acts on it without the means to check.
+**Place it on the AIM Diamond:** Deciding has become approving (3, authentic activity), and the client cannot tell whether a person attended to them (4, without stigma). The target sets the pace (2, act toward their pursuit). Direction has shifted: the summary frames each decision, and the caseworker acts on it without the means to check.
 
-**Tracing it upstream.** The target came from the ministry's business case. The vendor's tool does not read scanned documents, and no one told the caseworkers. The review form is online only.
+**Trace it upstream:** The target came from the ministry's business case. The vendor's tool does not read scanned documents, and no one told the caseworkers. The review form is online only.
 
-**A moved barrier.** The tool was brought in to fix a backlog that kept clients waiting, a problem at the level of Action. Without time to check, it created a new problem at the level of Participation.
+**A moved barrier:** The tool was brought in to fix a backlog that kept clients waiting, a problem at the level of Action. Without time to check, it created a new problem at the level of Participation.
 
-**Testing the fixes:**
+**Test the fixes:**
 
 | Proposed fix | Result against the six checks |
 |---|---|
@@ -139,9 +139,9 @@ The office brought the tool in, but the ministry kept the target of 60 files a d
 | Add a line to every letter saying AI was used | Passes the checks, but does not fix the problem: the decision is still made without anyone reading the file. |
 | Summaries link each point to its source page and list what the tool could not read. The caseworker reads the parts the decision turns on before deciding. The target is reset to that pace. Letters name the caseworker and give a direct number. Reviews can be asked for by phone, letter, in person or online. Jordan's decision is reviewed now. | Passes all six. |
 
-**Owner and follow-up.** The regional manager owns the change to how decisions are made and takes the target to the ministry, with a date for an answer within a month. The office will know it is fixed when every decision letter names the person who read the file, and reviews caused by unread documents stop.
+**Owner and follow-up:** The regional manager owns the change to how decisions are made and takes the target to the ministry, with a date for an answer within a month. The office will know it is fixed when every decision letter names the person who read the file, and reviews caused by unread documents stop.
 
-## Participating: Kiran's own use
+## Participate: Kiran's own use
 
 Kiran is writing to a client whose support is ending because their circumstances have changed. It is a hard letter. Before using AI, Kiran works through the five questions.
 

@@ -1,11 +1,11 @@
 ---
 title: Universal Design for AI-Mediated (AIM) Activities
-subtitle: Participating: Using AI in Your Own Work
+subtitle: Participate: Use AI in Your Own Work
 orientation: portrait
 onepage: true
 ---
 
-**Before you use AI in an activity yourself, find the part that is yours.** Every activity has a core, the part you came for: the argument in an essay, the judgment in a decision, the words that explain it to someone who depends on them. AI can help with everything around that core. When it takes over the core itself, the work still gets done, but you are no longer directing it, and the activity stops building what it was meant to build in you.
+**Before you use AI in an activity yourself, find the part that is yours:** Every activity has a core, the part you came for: the argument in an essay, the judgment in a decision, the words that explain it to someone who depends on them. AI can help with everything around that core. When it takes over the core itself, the work still gets done, but you are no longer directing it, and the activity stops building what it was meant to build in you.
 
 These five questions are a pause, not a test. There is no score and no permission at the end. They take you once around the AIM Diamond, with you at the Person corner: from the core of what you are doing, to you, to the people around you, to the tool and its rules, and on to what your use leaves behind. If you use AI as assistive technology, that use is yours to direct, and nothing here asks you to justify or disclose it.
 
@@ -26,6 +26,6 @@ These five questions are a pause, not a test. There is no score and no permissio
 - no one could check it without the same tool; or
 - the AI would become the only way to do the activity.
 
-If AI is not yet used in the activity, your team can use the Planning guide. If something has already gone wrong, use the Fixing guide.
+If AI is not yet used in the activity, your team can use the Plan guide. If something has already gone wrong, use the Fix guide.
 
-**Two examples.** Alex, a student writing in a second language, writes the argument of each essay and uses a grammar tool on the wording, reading each change and keeping only the ones that keep the meaning. Kiran, a caseworker, writes the explanation in a hard letter in Kiran's own words and uses the office's tool to suggest plainer words, checking each one against the regulation. When the tool's summary of a file suggests a different decision from Kiran's, Kiran takes it to a supervisor, because that judgment acts on someone else.
+**Two examples:** Alex, a student writing in a second language, writes the argument of each essay and uses a grammar tool on the wording, reading each change and keeping only the ones that keep the meaning. Kiran, a caseworker, writes the explanation in a hard letter in Kiran's own words and uses the office's tool to suggest plainer words, checking each one against the regulation. When the tool's summary of a file suggests a different decision from Kiran's, Kiran takes it to a supervisor, because that judgment acts on someone else.

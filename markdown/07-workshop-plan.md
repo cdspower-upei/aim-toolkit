@@ -20,7 +20,7 @@ By the end, the team will have:
 
 Invite **6 to 12 people** who between them cover each position the technology affects: people who will use it, people who receive what it produces, people whose information goes into it, the people whose work changes, and someone who can change the rules and the tool.
 
-**Invite people for their position, not for who they are.** Nobody should be invited as the representative of a group, and nobody should have to disclose a disability, a diagnosis, or other personal details to take part. Where you ask people outside the team, such as clients or students, to give their time, recognize it as you would any other expert contribution, for example with payment, credit, or time released from other work.
+**Invite people for their position, not for who they are:** Nobody should be invited as the representative of a group, and nobody should have to disclose a disability, a diagnosis, or other personal details to take part. Where you ask people outside the team, such as clients or students, to give their time, recognize it as you would any other expert contribution, for example with payment, credit, or time released from other work.
 
 # Roles
 
@@ -37,7 +37,7 @@ Invite **6 to 12 people** who between them cover each position the technology af
 - [ ] For fixing: write down the problem as it was met, as a problem with the activity, not with a person. Leave out anything that could identify who reported it, unless they have asked to be named.
 - [ ] Gather the rules that apply: technology or AI policy, disclosure rules, targets, and any exemption process.
 - [ ] Draft a first list of positions the technology affects.
-- [ ] Send the Field Guide, the Planning or Fixing guide, and the poster at least three working days ahead, in the formats people need.
+- [ ] Send the Field Guide, the Plan or Fix guide, and the poster at least three working days ahead, in the formats people need.
 - [ ] Print or share one blank Planning or Fixing Worksheet per position you plan to walk.
 
 **Make the session itself accessible:**
@@ -58,7 +58,7 @@ The first and last parts are the same for both agendas. The middle differs.
 |---|---|---|
 | 0–10 | Welcome and ground rules | Purpose of the session, the ground rules, and the planned use of the technology. |
 | 10–20 | The AIM Diamond in ten minutes | Walk through the poster: whose direction, the core of the pursuit, the four corners, the six questions, the three levels, and Pre- and Post-Activity. |
-| 20–30 | The activity and its core | Name the core of the pursuit and the supporting tasks, and who says what the core is. Agree the list of positions, and choose two or three to walk today. |
+| 20–30 | Name the activity and its core | Name the core of the pursuit and the supporting tasks, and who says what the core is. Agree the list of positions, and choose two or three to walk today. |
 | 30–40 | Whose direction? | For each chosen position, place the planned use on the "Whose direction?" table in the Field Guide, from both sides. |
 | 40–70 | The six questions, as a forecast | In small groups, one per position, work through questions 1 to 6: what would change for this person? About five minutes per question. |
 | 70–80 | Around the AIM Diamond | All together: Pre-Activity and Post-Activity. |
@@ -73,7 +73,7 @@ The first and last parts are the same for both agendas. The middle differs.
 | 0–10 | Welcome and ground rules | Purpose of the session, the ground rules, and the problem as it was met. |
 | 10–20 | The AIM Diamond in ten minutes | Walk through the poster: whose direction, the core of the pursuit, the four corners, the six questions, the three levels, and Pre- and Post-Activity. |
 | 20–30 | Whose activity is it? | List everyone whose activity the problem affects, not only the person who reported it. Name the core of the pursuit. Choose two or three positions to walk today. |
-| 30–50 | Placing it on the AIM Diamond | In small groups, one per position, find the edges and levels where the problem sits, and ask whose direction the activity now follows. |
+| 30–50 | Place it on the AIM Diamond | In small groups, one per position, find the edges and levels where the problem sits, and ask whose direction the activity now follows. |
 | 50–65 | Where it came from | All together: trace the problem upstream to the tool, rule, default, target or norm that produced it, and who made it. Ask whether it is a moved barrier. |
 | 65–85 | Fixes and checks | Propose fixes, including the obvious one, and test each against the six checks. Prefer restating the core over an exception. |
 | 85–90 | Actions and close | Assign an owner, a date, and how you will know it worked. Agree how to put right what happened to the person who reported it. |
@@ -90,7 +90,7 @@ The first and last parts are the same for both agendas. The middle differs.
 
 ## Prompts for each segment
 
-**The activity and its core (planning) or whose activity is it? (fixing)**
+**Name the activity and its core (planning) or whose activity is it? (fixing)**
 
 - "Who receives what this technology produces? Who never sees it but lives with its results?"
 - "What is this activity meant to build or achieve? Which part of the pursuit is the point?"
@@ -125,10 +125,10 @@ The first and last parts are the same for both agendas. The middle differs.
 
 ## Watch for
 
-- **Fixes for one group.** When a proposal starts "for people who...", ask whether it could be built into the activity for everyone.
-- **The four patterns.** Disclosure that exposes, detection that marks, designs that categorize, and designing in isolation (see "Four patterns to watch for" in the Field Guide). Name them when they come up.
-- **One voice per position.** If a single person is speaking for a whole position, record it as one view and plan to hear more.
-- **Explaining labour.** If affected people are doing all the explaining, pause and ask the decision holder what they already know or can find out.
+- **Fixes for one group:** When a proposal starts "for people who...", ask whether it could be built into the activity for everyone.
+- **The four patterns:** Disclosure that exposes, detection that marks, designs that categorize, and designing in isolation (see "Four patterns to watch for" in the Field Guide). Name them when they come up.
+- **One voice per position:** If a single person is speaking for a whole position, record it as one view and plan to hear more.
+- **Explaining labour:** If affected people are doing all the explaining, pause and ask the decision holder what they already know or can find out.
 
 # After the session
 
@@ -138,7 +138,7 @@ The first and last parts are the same for both agendas. The middle differs.
 - For fixing: tell the person who reported the problem what will change and when, in the way they prefer.
 - Take the AIM Walk again whenever the technology, the rules, or the people change in a meaningful way, and at least once a year.
 
-# Adapting the workshop
+# Adapt the Workshop
 
 **45-minute version:** walk only the position most affected, skip the ten-minute Diamond introduction if people have read the Field Guide, and give the six questions 20 minutes in one group.
 

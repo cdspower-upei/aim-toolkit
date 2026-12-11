@@ -6,7 +6,7 @@ Christopher Power, Professor, School of Mathematical and Computational Sciences,
 
 Version 0.9 (preprint), December 2026. Licensed under CC BY 4.0 (see [LICENSE.md](LICENSE.md)).
 
-The toolkit is aligned with *The Approach Behind the Toolkit* ([approach/the-approach.md](approach/the-approach.md)), which sets out the ideas behind it.
+The toolkit is aligned with *Toolkit Origin and Approach* ([approach/the-approach.md](approach/the-approach.md)), which sets out the ideas behind it.
 
 **Cite as:** Power, C. (2026). *Universal Design for AI-Mediated (AIM) Activities* (Version 0.9, preprint). Zenodo. https://doi.org/10.5281/zenodo.25036300. See [CITATION.cff](CITATION.cff).
 
@@ -15,15 +15,15 @@ The toolkit is aligned with *The Approach Behind the Toolkit* ([approach/the-app
 | Piece | What it is for | PDF | Word | Markdown |
 |---|---|---|---|---|
 | **Field Guide** | Why human direction matters, the three paths, core of activities versus supporting tasks, the AIM Diamond and its six questions and the checks for any fix. | [pdf](pdf/01-field-guide.pdf) | [docx](word/01-field-guide.docx) | [md](markdown/01-field-guide.md) |
-| **Planning** | For a team deciding whether, and how, to bring AI into an activity, or designing a tool or service: seven steps to a decision and its terms. | [pdf](pdf/02-planning.pdf) | [docx](word/02-planning.docx) | [md](markdown/02-planning.md) |
-| **Fixing** | For a team responding to a problem someone has met where AI is already in use: seven steps to a fix that passes the six checks. | [pdf](pdf/03-fixing.pdf) | [docx](word/03-fixing.docx) | [md](markdown/03-fixing.md) |
-| **Participating** | Five questions on one page for anyone about to use AI in their own work, and when to take a use to the team. | [pdf](pdf/04-participating.pdf) | [docx](word/04-participating.docx) | [md](markdown/04-participating.md) |
+| **Plan** | For a team deciding whether, and how, to bring AI into an activity, or designing a tool or service: seven steps to a decision and its terms. | [pdf](pdf/02-planning.pdf) | [docx](word/02-planning.docx) | [md](markdown/02-planning.md) |
+| **Fix** | For a team responding to a problem someone has met where AI is already in use: seven steps to a fix that passes the six checks. | [pdf](pdf/03-fixing.pdf) | [docx](word/03-fixing.docx) | [md](markdown/03-fixing.md) |
+| **Participate** | Five questions on one page for anyone about to use AI in their own work, and when to take a use to the team. | [pdf](pdf/04-participating.pdf) | [docx](word/04-participating.docx) | [md](markdown/04-participating.md) |
 | **Planning Worksheet** | The form a team fills in when planning, one copy for each person the technology would act on. | [pdf](pdf/05-planning-worksheet.pdf) | [docx](word/05-planning-worksheet.docx) | [md](markdown/05-planning-worksheet.md) |
 | **Fixing Worksheet** | The form a team fills in when fixing a problem, one copy for each person whose activity the problem affects. | [pdf](pdf/06-fixing-worksheet.pdf) | [docx](word/06-fixing-worksheet.docx) | [md](markdown/06-fixing-worksheet.md) |
 | **Workshop Plan** | A 90-minute session for running the AIM Walk with a team, with a planning agenda and a fixing agenda. | [pdf](pdf/07-workshop-plan.pdf) | [docx](word/07-workshop-plan.docx) | [md](markdown/07-workshop-plan.md) |
 | **AIM Diamond Poster** | The diagram on one page, for walls, slides, and meetings. | [pdf](pdf/08-aim-diamond-poster.pdf) | [docx](word/08-aim-diamond-poster.docx) | [md](markdown/08-aim-diamond-poster.md) |
 | **Cases** | Two activities, feedback on student essays and decision letters in a public service, each followed through all three paths. | [pdf](pdf/09-cases.pdf) | [docx](word/09-cases.docx) | [md](markdown/09-cases.md) |
-| **The Approach Behind the Toolkit** | The ideas, foundations, and open questions behind the toolkit. Optional reading. | [pdf](approach/the-approach.pdf) | [docx](approach/the-approach.docx) | [md](approach/the-approach.md) |
+| **Toolkit Origin and Approach** | The ideas, foundations, and open questions behind the toolkit. Optional reading. | [pdf](approach/the-approach.pdf) | [docx](approach/the-approach.docx) | [md](approach/the-approach.md) |
 
 The diagrams are also available on their own in [figures/](figures/): the question diagram, the simplified diamond and the scribe illustration, each as a vector PDF and a PNG.
 
@@ -36,8 +36,8 @@ The diagrams are also available on their own in [figures/](figures/): the questi
 ## Getting started
 
 1. Read the **Field Guide** (about 30 minutes), and choose your path.
-2. **Planning** or **Fixing:** read that guide, then book a 90-minute session using the **Workshop Plan**. Share the Field Guide, the guide and the **Poster** beforehand, and fill in one **Planning** or **Fixing Worksheet** per position during the session.
-3. **Participating:** work through the five questions before you use AI, and take the use to your team if they say to.
+2. **Plan** or **Fix:** read that guide, then book a 90-minute session using the **Workshop Plan**. Share the Field Guide, the guide and the **Poster** beforehand, and fill in one **Planning** or **Fixing Worksheet** per position during the session.
+3. **Participate:** work through the five questions before you use AI, and take the use to your team if they say to.
 4. Act on what you find, and take the AIM Walk again whenever the technology, the rules, or the people change.
 
 ## Adapting the toolkit

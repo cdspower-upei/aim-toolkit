@@ -9,15 +9,15 @@ fillable: true
 
 Each copy records one **AIM Walk** that starts from a problem someone has met where AI, or another technology, is already in use. Fill in **one copy for each person whose activity the problem affects**: the person who met it, and anyone else it affects, even if they have not reported it. The cause comes later, under "Where it came from": at the start, you know what happened, not why. Write the problem as a problem with the activity, not with a person, and leave out diagnoses and personal details. No one needs to disclose anything about themselves to report a problem or to take part.
 
-The steps follow the Fixing guide. The numbers match the edges of the AIM Diamond in the Field Guide and on the poster.
+The steps follow the Fix guide. The numbers match the edges of the AIM Diamond in the Field Guide and on the poster.
 
-# The problem
+# Describe the Problem
 
 <!-- cols: L{5.2cm}Y -->
 <!-- rowheight: 1.1cm -->
 | Item | Details |
 |---|---|
-| The problem as it was met: what happened, and what it cost the people it reached | |
+| Describe the problem, not the person: what happened, and what it cost the people it reached | |
 | Activity (what people are doing, and why) | |
 | Technology and what it does in this activity | |
 | Position this copy is written from | |
@@ -25,7 +25,7 @@ The steps follow the Fixing guide. The numbers match the edges of the AIM Diamon
 | Everyone else the problem affects, whether or not they reported it | |
 | Team and date | |
 
-# Placing it on the AIM Diamond
+# Place It on the AIM Diamond
 
 Mark the steps where the problem sits, and write what you found.
 
@@ -56,7 +56,7 @@ Mark the steps where the problem sits, and write what you found.
 | Who can change it now | |
 | Is it a moved barrier: the result of an earlier fix at another level? | |
 
-# Checking each proposed fix
+# Check Each Proposed Fix
 
 Write each fix in a row, then answer the six checks with yes or no. A fix needs **no** in columns 1 to 4 and **yes** in columns 5 and 6.
 
