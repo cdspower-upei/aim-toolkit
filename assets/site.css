@@ -718,7 +718,7 @@ address.contact{font-style:normal}
 /* The line under "What are you currently trying to do with AI?" spans the path boxes below it. */
 #start + p{max-width:none}
 
-/* Navigation boxes: the home page's "Explore the AIM Toolkit" and the Resources page. */
+/* Navigation boxes: the home page's "Explore the UD-AIM Toolkit" and the Resources page. */
 .navboxes{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:640px){.navboxes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .navboxes li{position:relative;max-width:none;margin:0;border:1px solid var(--green);background:var(--green-soft);border-radius:16px;padding:18px 20px}

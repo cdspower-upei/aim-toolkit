@@ -23,7 +23,7 @@ However, AI introduces a barrier that interactive systems have not previously pr
 
 Organizations commonly ask "how do we introduce AI?" rather than asking what they want AI to do for people in a particular activity, and who, beyond the person using it, sets the tools, rules and settings within which AI operates. There is therefore a gap between the decisions organizations are making and the questions those decisions require.
 
-To address this gap, the AIM toolkit locates its questions and checks at the level of the *activity* rather than the technology. Instead of starting from "how do we use AI to...", it asks how an activity can be opened to everyone in ways that keep people directing the core of their pursuits, and with that, their meaning and dignity. Human direction is therefore not a preference to be traded against efficiency. It is a condition of flourishing.
+To address this gap, the UD-AIM toolkit locates its questions and checks at the level of the *activity* rather than the technology. Instead of starting from "how do we use AI to...", it asks how an activity can be opened to everyone in ways that keep people directing the core of their pursuits, and with that, their meaning and dignity. Human direction is therefore not a preference to be traded against efficiency. It is a condition of flourishing.
 
 # Toolkit Key Concepts
 
@@ -124,7 +124,7 @@ This creates an ordering of outcomes that runs against intuitions about the purp
 
 As an example, an AI description of an image, labelled as an AI description, is therefore better than none. However, this is only true if the person has the time to check or stakes that are low enough to act knowing that label. Presented as fact, the same description is worse than nothing if it is wrong.
 
-# AIM Toolkit Overview
+# UD-AIM Toolkit Overview
 
 The toolkit is organized around three paths, which correspond to the three situations described at the start of this document: *Plan*, for a team deciding whether and how to bring AI into an activity, or designing a tool or service around other people's activities; *Fix*, for a team responding to a problem someone has met where AI is already in use; and *Participate*, for a person about to use AI in their own work, learning or play. The paths differ in where they start and what they produce, a decision and its terms, a fix and its owner, or a considered choice, but they draw on the same content. Two cases, feedback on student essays in a university course and decision letters in a public income-support office, are followed through all three paths in the practitioner materials.
 
@@ -154,7 +154,7 @@ The toolkit's overall approach to any redesign to address a barrier someone has 
 
 Returning to the essay example, the statement about how the essay will be marked is nonclusive, while the one allowing only students with accommodations to use AI marks those students by the very thing designed to assist them and level the playing field. Requiring an approved accommodation works only once someone has declared what kind of person they are; it makes their path visible to others, and positions them as the one who needs help. By asking people to do that, we create new barriers in the course of removing old ones.
 
-To address this, when using the AIM toolkit people are encouraged to make six checks against any proposed AI-enabled design. Specifically, check that:
+To address this, when using the UD-AIM toolkit people are encouraged to make six checks against any proposed AI-enabled design. Specifically, check that:
 
 1. no one has to state what kind of person they are; 
 2. no one's path becomes visible while using the design; 
