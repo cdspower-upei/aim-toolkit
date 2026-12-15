@@ -1,6 +1,7 @@
 // Universal Design for AI-Mediated (AIM) Activities: small enhancements.
-// Every page works without this script. It stores one thing, the reader's
-// light/dark choice, in this browser only (localStorage); nothing is sent.
+// Every page works without this script. It stores only the reader's display
+// choices (text size, light or dark, colours) in this browser (localStorage);
+// nothing is sent.
 (() => {
   const root = document.documentElement;
 
@@ -22,6 +23,45 @@
       show();
     });
     show();
+  }
+
+  // Display panel: text size, light or dark, and colour scheme. Each choice
+  // sets a data attribute on <html> (read by site.css) and is kept in this
+  // browser only; the default for each is no attribute and nothing stored.
+  // The panel is a disclosure: the button shows and hides it; Escape, a click
+  // outside it or moving focus out of it closes it.
+  const display = document.querySelector('.display');
+  if (display) {
+    const btn = display.querySelector('.display-btn');
+    const panel = display.querySelector('.display-panel');
+    const keys = { text: 'aim-text', theme: 'aim-theme', scheme: 'aim-scheme' };
+    const radios = g => [...panel.querySelectorAll(`input[name="dp-${g}"]`)];
+    const apply = (g, v) => {
+      if (v) root.dataset[g] = v; else delete root.dataset[g];
+      try { v ? localStorage.setItem(keys[g], v) : localStorage.removeItem(keys[g]); } catch (e) {}
+    };
+    const sync = () => {
+      for (const g in keys) {
+        const rs = radios(g);
+        (rs.find(r => r.value === (root.dataset[g] || '')) || rs[0]).checked = true;
+      }
+    };
+    // A stored value this version does not offer falls back to the default.
+    for (const g in keys) if (root.dataset[g] && !radios(g).some(r => r.value === root.dataset[g])) apply(g, '');
+    sync();
+    panel.addEventListener('change', e => {
+      const g = e.target.name && e.target.name.slice(3);
+      if (g in keys) apply(g, e.target.value);
+    });
+    panel.querySelector('.dp-reset').addEventListener('click', () => { for (const g in keys) apply(g, ''); sync(); });
+    const open = on => { panel.hidden = !on; btn.setAttribute('aria-expanded', String(on)); };
+    btn.addEventListener('click', () => open(panel.hidden));
+    display.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && !panel.hidden) { e.stopPropagation(); open(false); btn.focus(); }
+    });
+    document.addEventListener('click', e => { if (!panel.hidden && !display.contains(e.target)) open(false); });
+    display.addEventListener('focusout', e => { if (!panel.hidden && e.relatedTarget && !display.contains(e.relatedTarget)) open(false); });
+    display.hidden = false;
   }
 
   // The AIM Diamond page. Without this script every part is shown in full.
