@@ -38,8 +38,8 @@ For each step, write what you expect would change for this person if the technol
 | Whose direction? | Whose direction would it be: the person's, through the technology, or the technology's, in their place? Do they still do the part they care about? Can the people it acts on respond and direct what happens to them: a say in the rules, a choice of defaults, a way to refuse? Who decided who directs? | | |
 | 1 | Can the person interact with the technology? Can everyone use it, with the tools they rely on, without constant correcting? | | |
 | 2 | Can the person act toward their pursuit? Can they take the actions it calls for, at a pace that fits them, and get a usable result without special ways of wording requests? | | |
-| 3 | Can the person engage with the authentic activity? Is this still the pursuit they set out on? Can they check that what comes out is what they intended, with a second way to reach the material, the time to do it, and a record of where each part came from? | | |
-| 4 | Can the person participate without stigma? Can they use or decline the technology without suspicion? Do people know whether a person attended to them? | | |
+| 3 | Can the person engage with the authentic activity? Is this still the pursuit they set out on? Can they check that what comes out is what they intended, with a second way to reach the material, the time to do it, and a record of where each part came from? Do people know whether a person attended to them? | | |
+| 4 | Can the person participate without stigma? Can they use or decline the technology without suspicion? | | |
 | 5 | Can the person see themselves in the activity? Do the technology's outputs show people like them? | | |
 | 6 | Can the person participate on equitable terms? Does any technology rule sort, single out, or make people ask? | | |
 | Pre-Activity | Who made the tools and rules, and did the people affected have a say? Who can change them? What information goes in, and whose is it? | | |

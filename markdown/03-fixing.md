@@ -44,7 +44,7 @@ Find the edge or edges where the problem sits, and the level: Interaction, Actio
 
 *In education:* the detector turns a difference in writing into suspicion (question 4), and the accommodation rule sorts students into kinds and logs how they work (question 6). Direction has not shifted: Alex builds the argument, and the grammar tool works on the wording.
 
-*In public service:* deciding has become approving (question 3), clients cannot tell whether anyone attended to them (question 4), and direction has shifted: the summary frames each decision.
+*In public service:* deciding has become approving, and clients cannot tell whether anyone read their file (question 3). Direction has shifted: the summary frames each decision.
 
 *Field Guide:* "Ask Six Questions" and "Ask Who Is Directing?"
 

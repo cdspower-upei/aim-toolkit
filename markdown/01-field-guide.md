@@ -112,12 +112,6 @@ Then ask from the other side: **can the people the technology acts on respond to
 - Do they still do the part they care about, or has someone or something taken it over?
 - As the technology acts more on its own, are there points where decisions can be reviewed and reversed?
 
-<!-- not-on-site -->
-
-**In education:** Sam took up teaching to help students learn to write well and construct a good persuasive argument, and writing feedback is where that happens. If a tool drafts the comments and Sam approves them, feedback goes back on time, but the part Sam cares about now follows the tool's direction.
-
-<!-- end not-on-site -->
-
 # Walk the AIM Diamond
 
 The AIM Diamond is a model of any activity a person takes part in. It has four corners.
@@ -154,7 +148,7 @@ The edges fall into three levels, which people usually meet in this order:
 
 **A fix at one level that creates a problem at a higher level has not worked:** For example, an AI writing aid solves a drafting problem, and then a rule requiring everyone to disclose AI use exposes the people who rely on it. The barrier has moved, and the activity is still closed to them.
 
-![The AIM Diamond. Four corners: Person on the left; Tools, Rules and Setting at the top (tools, content, written rules, conditions of use, the built and natural setting), where technology sits; Pursuit on the right (the endeavour, its purpose, its meaning, its intended results); Community, Roles and Norms at the bottom (colleagues, clients, helpers, institutions, who does what, attitudes and unwritten rules). Six numbered edges join the corners, each with an arrow at both ends, and each carries a question: 1 Can the person interact with the technology? 2 Can the person act toward their pursuit? 3 Can the person engage with the authentic activity? 4 Can the person participate without stigma? 5 Can the person see themselves in the activity? 6 Can the person participate on equitable terms? At the centre: Whose direction? Above: Start, whose activity is this? Below: Pre-Activity, who made the tools and rules, and did the people affected have a say? Post-Activity, what will this leave people with, and what will a fix knock on to? Line styles show the level: solid for Interaction, dashed for Action, dash-dot for Participation.](../figures/diamond-questions.png)
+![The AIM Diamond. Four corners: Person on the left, the one taking part; Tools, Rules and Setting at the top, where the technology sits; Pursuit on the right, the endeavour; Community, Roles and Norms at the bottom, who does what, and what is expected. Six numbered edges join the corners, each with an arrow at both ends and a short label: 1, between Person and Tools, interact with the technology; 2, between Person and Pursuit, act toward their pursuit; 3, between Tools and Pursuit, engage with the authentic activity; 4, between Person and Community, participate without stigma; 5, between Pursuit and Community, see themselves in the activity; 6, between Tools and Community, participate on equitable terms. At the centre: Whose direction? Above: Start, whose activity is this? A key shows the level by line style: solid for Interaction, dashed for Action, dash-dot for Participation.](../figures/diamond-questions.png)
 
 *Figure 2. The AIM Diamond for technology-mediated activities.*
 
@@ -222,12 +216,13 @@ Each question has things to look for, and examples from the two cases in this pa
 - Does structure survive, such as headings, tables, and mathematics, or is there a link back to the original?
 - Does it show where each part came from: written by a person, carried over unchanged from a source, converted from another form, or inferred by the model?
 - Is the technology anyone's *only* way to reach the material? If so, the duty to check rests with whoever made and deployed it, not with that person.
+- Do the people on the receiving end know whether a person attended to them?
 
 <!-- not-on-site -->
 
-**In education:** the tool comments on a summary of each essay, not the essay itself. It misses that Alex's argument turns on a counterexample in the last paragraph, and praises a point the essay never makes. Sam, with 300 essays to approve, now checks comments instead of reading essays, and has no time to catch it. The feedback is fluent and wrong.
+**In education:** the tool comments on a summary of each essay, not the essay itself. It misses that Alex's argument turns on a counterexample in the last paragraph, and praises a point the essay never makes. Sam, with 300 essays to approve, now checks comments instead of reading essays, and has no time to catch it. The feedback is fluent and wrong, and Alex cannot tell whether Sam read the essay at all.
 
-**In public service:** the summary of Jordan's file says Jordan has no children at home, because the custody agreement is a scanned document the tool cannot read. The letter is clear, polite, and wrong. At 60 files a day, Kiran is approving decisions, not making them.
+**In public service:** the summary of Jordan's file says Jordan has no children at home, because the custody agreement is a scanned document the tool cannot read. The letter is clear, polite, and wrong. At 60 files a day, Kiran is approving decisions, not making them. When Jordan calls, no one can say who read the file.
 
 <!-- end not-on-site -->
 
@@ -243,13 +238,12 @@ Each question has things to look for, and examples from the two cases in this pa
 - Can people use the technology, or decline it, without suspicion or explanation?
 - Can people take part without having to hide how they work?
 - Does the technology, or do the people around it, repeat stereotypes or pity?
-- Do the people on the receiving end know whether a person attended to them?
 
 <!-- not-on-site -->
 
-**In education:** Alex gets polished comments and cannot tell whether Sam read the essay at all. The course also runs an AI-writing detector, which flags Alex's essay because of the grammar tool Alex drafts with, and Alex is asked to explain.
+**In education:** the course runs an AI-writing detector, which flags Alex's essay because of the grammar tool Alex drafts with, and Alex is asked to explain how the essay was written.
 
-**In public service:** Jordan receives a clear letter and cannot tell whether anyone read the file. When Jordan calls, no one can say who did.
+**In public service:** every letter the tool drafts ends with a warning about the penalties for false claims, as if each client were suspected of fraud. When Jordan calls to ask for a person to read the file, the call is logged as a dispute.
 
 <!-- end not-on-site -->
 

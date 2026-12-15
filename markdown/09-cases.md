@@ -26,18 +26,17 @@ The department is considering an AI tool that drafts feedback on each essay from
 
 - **1. Interact:** the tool puts its comments in one block at the end of the essay, not beside the sentences they refer to. Students reading on a phone could not tell which comment goes with which paragraph.
 - **2. Act:** once the tool is in use, the department is likely to expect feedback at the tool's pace, which leaves Sam's careful comments for late at night.
-- **3. Authentic activity:** the tool works from a summary of each essay, not the essay. It would miss an argument that turns on a counterexample in the last paragraph, and Sam, checking 300 sets of comments, would have little time to catch it.
-- **4. Without stigma:** students would get polished comments and could not tell whether Sam read their essay.
-- **5. See themselves:** the tool's idea of a strong essay follows one style of argument. It marks down essays that build a case through a story or a worked example, a style many students bring from home.
+- **3. Authentic activity:** the tool works from a summary of each essay, not the essay. It would miss an argument that turns on a counterexample in the last paragraph, and Sam, checking 300 sets of comments, would have little time to catch it. Students would get polished comments and could not tell whether Sam read their essay.
+- **4. Without stigma:** the tool would flag essays that read as machine-written, and students who draft with grammar or dictation tools would be asked to explain how they wrote.
+- **5. See themselves:** the tool's idea of a strong essay follows one style of argument. It marks down essays that build a case through a story, a style many students bring from home.
 - **6. Equitable terms:** the vendor reports each instructor's use of the tool to the department.
-- **Pre-Activity:** the tool would be chosen centrally, with no instructors or students involved. Student essays would go to an outside vendor.
-- **Post-Activity:** students would learn to write for what the tool rewards, and teaching assistants would never learn to write feedback themselves.
+- **Pre-Activity:** the tool was chosen centrally, with no instructors or students involved. Student essays are sent to an outside vendor without anyone being aware when choosing the tool.
+- **Post-Activity:** students would learn to write for what the tool rewards, and teaching assistants would never learn to write feedback themselves. The vendor would train its model on the submitted essays.
 
 **The decision: yes, for supporting tasks only.**
 
 - Sam and the teaching assistants write the comments on each essay's argument. The tool may check comments for clarity and tone, and format them, at the instructor's choice.
-- Comments sit beside the sentences they refer to.
-- The turnaround time is set at the pace of careful reading: two weeks, not one.
+- The turnaround time is set at the pace assuming human contribution to reading: two weeks, not one.
 - Instructor use is not reported to anyone.
 - Students are told how their essays are handled, and essays go to the vendor only with the course's data agreement in place.
 
@@ -99,8 +98,8 @@ The office has a backlog of several months. The ministry wants to bring in an AI
 
 - **1. Interact:** the drafted letters come out as scanned-style PDFs that disabled clients who use screen readers cannot read.
 - **2. Act:** the ministry's business case counts on caseworkers clearing 60 files a day, the tool's pace, not the pace of reading a file.
-- **3. Authentic activity:** a summary can drop the one fact a decision turns on, and the letter built on it will be fluent and wrong. At 60 files a day, caseworkers would be approving, not deciding, with no time to check the summary against the file.
-- **4. Without stigma:** clients would get accurate-sounding letters and could not tell whether anyone read their file.
+- **3. Authentic activity:** a summary can drop the one fact a decision turns on, and the letter built on it will be fluent and wrong. At 60 files a day, caseworkers would be approving, not deciding, with no time to check the summary against the file. Clients would get accurate-sounding letters and could not tell whether anyone read their file.
+- **4. Without stigma:** every drafted letter would end with a warning about the penalties for false claims, as if each client were suspected of fraud, and a client who asked for a person to read their file would be logged as disputing the decision.
 - **5. See themselves:** the letter templates assume one kind of household: two parents, one address, names in the Latin alphabet.
 - **6. Equitable terms:** the vendor offers triage that sends unusual files to a slower queue, and reports each caseworker's use of the tool to supervisors.
 - **Pre-Activity:** the tool was chosen by the ministry, with no caseworkers or clients involved. Client files would go to the vendor.
@@ -125,7 +124,7 @@ The office brought the tool in, but the ministry kept the target of 60 files a d
 
 **Whose activity is it?** Jordan's, and the children's; every client whose file holds scanned documents; the caseworkers, who answer for decisions they had no time to check; and the appeals officers, who now see more reviews.
 
-**Place it on the AIM Diamond:** Deciding has become approving (3, authentic activity), and the client cannot tell whether a person attended to them (4, without stigma). The target sets the pace (2, act toward their pursuit). Direction has shifted: the summary frames each decision, and the caseworker acts on it without the means to check.
+**Place it on the AIM Diamond:** Deciding has become approving, and the client cannot tell whether a person read their file (3, authentic activity). The target sets the pace (2, act toward their pursuit). Direction has shifted: the summary frames each decision, and the caseworker acts on it without the means to check.
 
 **Trace it upstream:** The target came from the ministry's business case. The vendor's tool does not read scanned documents, and no one told the caseworkers. The review form is online only.
 

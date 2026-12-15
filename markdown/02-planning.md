@@ -44,7 +44,7 @@ Before anything else, ask whose direction the activity would follow for each per
 
 Take each of the six questions on the AIM Diamond and ask what would change for this person if the technology came in. You are forecasting, so write down what you expect and how sure you are, and ask the people in that position whether it matches what they know.
 
-*Example:* the summarizing tool could drop the one fact a decision turns on, and at 60 files a day no caseworker would have time to catch it (question 3). Clients would not know whether anyone read their file (question 4).
+*Example:* the summarizing tool could drop the one fact a decision turns on, and at 60 files a day no caseworker would have time to catch it. Clients would not know whether anyone read their file (question 3).
 
 *Field Guide:* "Ask Six Questions".
 
