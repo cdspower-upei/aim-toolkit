@@ -11,6 +11,8 @@ Each copy records one **AIM Walk** that starts from a problem someone has met wh
 
 The steps follow the Fix guide. The numbers match the edges of the AIM Diamond in the Field Guide and on the poster.
 
+<!-- newpage -->
+
 # Describe the Problem
 
 <!-- cols: L{5.2cm}Y -->
@@ -24,6 +26,8 @@ The steps follow the Fix guide. The numbers match the edges of the AIM Diamond i
 | Core of the pursuit: the part the activity exists to do or to build | |
 | Everyone else the problem affects, whether or not they reported it | |
 | Team and date | |
+
+<!-- newpage -->
 
 # Place It on the AIM Diamond
 
@@ -44,6 +48,8 @@ Mark the steps where the problem sits, and write what you found.
 | Pre-Activity | Who made the tools and rules, and did the people affected have a say? Who can change them? What information goes in, and whose is it? | | |
 | Post-Activity | What will this leave people with? Are the costs, including environmental, in proportion? What happens when the technology, or the person, changes? | | |
 
+<!-- newpage -->
+
 # Where it came from
 
 <!-- cols: L{5.2cm}Y -->
@@ -55,6 +61,8 @@ Mark the steps where the problem sits, and write what you found.
 | Who else this cause reaches, who may have met a different problem | |
 | Who can change it now | |
 | Is it a moved barrier: the result of an earlier fix at another level? | |
+
+<!-- newpage -->
 
 # Check Each Proposed Fix
 
@@ -75,6 +83,8 @@ Write each fix in a row, then answer the six checks with yes or no. A fix needs 
 | | | | | | | |
 | | | | | | | |
 | | | | | | | |
+
+<!-- newpage -->
 
 # Actions
 

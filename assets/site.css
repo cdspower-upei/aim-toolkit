@@ -324,6 +324,7 @@ footer.site-foot p{margin:0;max-width:none}
   .band{background:none;color:#000;border-bottom:2px solid #000}
   .longread.has-toc{grid-template-columns:minmax(0,1fr)}
   a{color:#000}
+  .newpage{break-before:page}
 }
 
 /* Home and the AIM Diamond page */

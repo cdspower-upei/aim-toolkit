@@ -7,9 +7,11 @@ fillable: true
 
 # How to use this worksheet
 
-Each copy records one **AIM Walk** for a planned use of AI, or of another technology, before it enters an activity. Fill in **one copy for each person whose activity the technology would act on**: the people who would use it, the people who would receive what it produces, the people whose information would go into it, and the the people whose work would change. Write from that person's position, about the activity, not about anyone's diagnosis or personal details. No one needs to disclose anything about themselves to take part.
+Each copy records one **AIM Walk** for a planned use of AI, or of another technology, before it enters an activity. Fill in **one copy for each person whose activity the technology would act on**: the people who would use it, the people who would receive what it produces, the people whose information would go into it, and the people whose work would change. Write from that person's position, about the activity, not about anyone's diagnosis or personal details. No one needs to disclose anything about themselves to take part.
 
 The steps follow the Plan guide. The numbers match the edges of the AIM Diamond in the Field Guide and on the poster.
+
+<!-- newpage -->
 
 # Name the Activity and Its Core
 
@@ -25,6 +27,8 @@ The steps follow the Plan guide. The numbers match the edges of the AIM Diamond 
 | Supporting tasks: the steps that just get it done | |
 | Who said what the core is: the person, or those who set the rules | |
 | Team and date | |
+
+<!-- newpage -->
 
 # Walk the Diamond as a Forecast
 
@@ -45,6 +49,8 @@ For each step, write what you expect would change for this person if the technol
 | Pre-Activity | Who made the tools and rules, and did the people affected have a say? Who can change them? What information goes in, and whose is it? | | |
 | Post-Activity | What will this leave people with? Are the costs, including environmental, in proportion? What happens when the technology, or the person, changes? | | |
 
+<!-- newpage -->
+
 # Make the Decision
 
 <!-- cols: L{5.2cm}Y -->
@@ -57,9 +63,11 @@ For each step, write what you expect would change for this person if the technol
 | What is recorded about people's use of it, and who sees it | |
 | The pace expected of people | |
 
+<!-- newpage -->
+
 # Check the Decision and Each Term
 
-Write the decision and each term in a row, then answer the six checks with yes or no. Each needs **no** in columns 1 to 4 and **yes** in columns 5 and 6.
+Write the decision in the first row. Then give each term its own row. The terms are the conditions you set under "Make the Decision": who directs the technology and what it may and may not do, how its output is checked, what is recorded, the pace expected, and any terms you set on the walk. Answer the six checks with yes or no. Each needs **no** in columns 1 to 4 and **yes** in columns 5 and 6.
 
 1. Does it require anyone to say what kind of person they are?
 2. Does it make anyone's path visible to others?
@@ -76,6 +84,8 @@ Write the decision and each term in a row, then answer the six checks with yes o
 | | | | | | | |
 | | | | | | | |
 | | | | | | | |
+
+<!-- keep -->
 
 # When we will walk it again
 
