@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use or adapt this toolkit, please cite it as below."
 title: "Universal Design for AI-Mediated (AIM) Activities"
-version: "0.9 (preprint)"
+version: "0.9.1 (preprint)"
 license:
   - CC-BY-NC-SA-4.0
   - CC-BY-NC-ND-4.0
@@ -29,7 +29,7 @@ abstract: >-
   the core of their activities when AI comes in, in service of human
   flourishing. It is organized around three paths: Planning, for a team
   deciding whether and how to bring AI into an activity or designing a tool
-  around other people's activities; Fixing, for a team responding to a problem
+  around other people's activities; Fixing, for a team responding to a barrier
   someone has met where AI is already in use; and Participating, for a person
   using AI in their own work. All three draw on the AIM Diamond, built on the
   Activity Diamond (the person, the pursuit, the tools, rules and setting where
@@ -44,7 +44,7 @@ abstract: >-
 preferred-citation:
   type: report
   title: "Universal Design for AI-Mediated (AIM) Activities"
-  version: "0.9 (preprint)"
+  version: "0.9.1 (preprint)"
   year: 2026
   month: 12
   publisher:

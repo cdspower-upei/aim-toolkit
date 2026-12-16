@@ -7,11 +7,11 @@ subtitle: Toolkit Origin and Approach
 
 This document sets out the *activity-centred* approach behind the *Universal Design for AI-Mediated (AIM) Activities* toolkit, and argues for why that approach matters now. AI is entering the activities through which people learn, work, care for one another, create and play, and in many of them it can now perform the very part of the activity that people came to do. This toolkit argues that the central task in bringing AI into those activities is to preserve human direction over the aims and pursuits at their core, because that direction is part of how people grow, find meaning and flourish in what they do. Access and equitable participation remain at the heart of the approach, since a person who cannot reach, act in or take part in an activity on equal terms has also lost direction over it.
 
-The toolkit is organized around three situations in which people need this approach. A team *planning* to bring AI into an activity needs to know what to ask before it arrives, and whether it should arrive at all; a team *fixing* a problem that someone has met where AI is already in use needs to trace that problem to its source without moving the barrier somewhere else; and a person *participating* in an activity, using AI in their own work, learning or play, needs a way to notice when the AI has begun to act in their place. Each situation has its own short guide, and all three share a Field Guide, a worksheet for each team path, a workshop plan and a poster. In those practitioner materials, the model described here is called the *AIM Diamond*, and the walkthrough built on it the *AIM Walk*; both are the Activity Diamond and the walkthrough discussed in this document.
+The toolkit is organized around three situations in which people need this approach. A team *planning* to bring AI into an activity needs to know what to ask before it arrives, and whether it should arrive at all; a team *fixing* a barrier that someone has met where AI is already in use needs to trace that barrier to its source without moving the barrier somewhere else; and a person *participating* in an activity, using AI in their own work, learning or play, needs a way to notice when the AI has begun to act in their place. Each situation has its own short guide, and all three share a Field Guide, a worksheet for each team path, a workshop plan and a poster. In those practitioner materials, the model described here is called the *AIM Diamond*, and the walkthrough built on it the *AIM Walk*; both are the Activity Diamond and the walkthrough discussed in this document.
 
 The toolkit can be used without reading this document. However, for those who want the reasoning and the foundations on which it was built, and the questions that remain open, this document gives an initial account of that work.
 
-This is Version 0.9, released as a preprint for use and comment by the general public. If you find the toolkit useful, or find parts of it hard to use or understand, the author would be grateful for feedback to integrate into the next version.
+This is Version 0.9.1, released as a preprint for use and comment by the general public. If you find the toolkit useful, or find parts of it hard to use or understand, the author would be grateful for feedback to integrate into the next version.
 
 # Introduction to AI-Mediated Activities
 
@@ -128,7 +128,7 @@ As an example, an AI description of an image, labelled as an AI description, is 
 
 # UD-AIM Toolkit Overview
 
-The toolkit is organized around three paths, which correspond to the three situations described at the start of this document: *Plan*, for a team deciding whether and how to bring AI into an activity, or designing a tool or service around other people's activities; *Fix*, for a team responding to a problem someone has met where AI is already in use; and *Participate*, for a person about to use AI in their own work, learning or play. The paths differ in where they start and what they produce, a decision and its terms, a fix and its owner, or a considered choice, but they draw on the same content. Two cases, feedback on student essays in a university course and decision letters in a public income-support office, are followed through all three paths in the practitioner materials.
+The toolkit is organized around three paths, which correspond to the three situations described at the start of this document: *Plan*, for a team deciding whether and how to bring AI into an activity, or designing a tool or service around other people's activities; *Fix*, for a team responding to a barrier someone has met where AI is already in use; and *Participate*, for a person about to use AI in their own work, learning or play. The paths differ in where they start and what they produce, a decision and its terms, a fix and its owner, or a considered choice, but they draw on the same content. Two cases, feedback on student essays in a university course and decision letters in a public income-support office, are followed through all three paths in the practitioner materials.
 
 All three paths draw on the same small set of material, kept short so that teams can use it *in situ* when decisions have to be made quickly: a walkthrough, the AIM Walk, to find barriers; and six checks to test any proposal.
 
@@ -195,9 +195,9 @@ The six checks for design were developed by the author through a series of worki
 
 # Version and feedback
 
-Version 0.9 (preprint), December 2026. Comments on this draft are welcome and will shape Version 1.0. Please indicate which part of the toolkit you are commenting on and, where possible, describe the activity in which you applied it.
+Version 0.9.1 (preprint), December 2026. Comments on this draft are welcome and will shape Version 1.0. Please indicate which part of the toolkit you are commenting on and, where possible, describe the activity in which you applied it.
 
-**Suggested citation:** Power, C. (2026). *Universal Design for AI-Mediated (AIM) Activities*, Version 0.9 (preprint). Zenodo. https://doi.org/10.5281/zenodo.25036300
+**Suggested citation:** Power, C. (2026). *Universal Design for AI-Mediated (AIM) Activities*, Version 0.9.1 (preprint). Zenodo. https://doi.org/10.5281/zenodo.25036300
 
 # References
 

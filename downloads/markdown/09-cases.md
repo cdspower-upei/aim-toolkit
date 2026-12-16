@@ -6,7 +6,7 @@ orientation: portrait
 
 # About these cases
 
-Each case follows one activity through all three paths: a team planning whether to bring AI in, a team fixing a problem someone met after it arrived, and a person participating, using AI in their own work. The Field Guide and the three path guides draw their examples from these cases. The people in them are invented; the problems are ones that people meet.
+Each case follows one activity through all three paths: a team planning whether to bring AI in, a team fixing a barrier someone met after it arrived, and a person participating, using AI in their own work. The Field Guide and the three path guides draw their examples from these cases. The people in them are invented; the barriers are ones that people meet.
 
 # Feedback on student essays
 
@@ -46,7 +46,7 @@ The department is considering an AI tool that drafts feedback on each essay from
 
 A year later, the department has also adopted an AI-writing detector and a policy: only students with an approved accommodation may use AI tools, and every use must be logged. The detector flags Alex's essay, because of the grammar tool Alex drafts with, and Alex is asked to explain how the essay was written. Alex does not have an accommodation and has to ask for an exception to keep using the grammar tool.
 
-**Describe the problem, not the person:** a student was flagged and questioned because of a writing tool, and now has to ask each term for permission to keep using it. It is written down as a problem with the policy and the detector, not with Alex.
+**Describe the barrier, not the person:** a student was flagged and questioned because of a writing tool, and now has to ask each term for permission to keep using it. It is written down as a barrier in the policy and the detector, not in Alex.
 
 **Whose activity is it?** Alex's; every student who writes in a second language or with writing support; the students who have accommodations, whose use is now logged; and the instructors who have to act on the detector's flags.
 
@@ -120,7 +120,7 @@ The office has a backlog of several months. The ministry wants to bring in an AI
 
 The office brought the tool in, but the ministry kept the target of 60 files a day. Jordan's application is turned down. The summary said Jordan has no children living at home, because the documents about Jordan's custody agreement are scanned, and the tool could not read them. The letter is clear and polite. When Jordan calls, no one can say who read the file, and Jordan is told to ask for a review through an online form within 30 days.
 
-**Describe the problem, not the person:** a client received a wrong decision, based on a summary that left out a fact in their file, and could not tell whether a person had read it. It is written down as a problem with how decisions are made, not with Kiran or with Jordan.
+**Describe the barrier, not the person:** a client received a wrong decision, based on a summary that left out a fact in their file, and could not tell whether a person had read it. It is written down as a barrier in how decisions are made, not in Kiran or in Jordan.
 
 **Whose activity is it?** Jordan's, and the children's; every client whose file holds scanned documents; the caseworkers, who answer for decisions they had no time to check; and the appeals officers, who now see more reviews.
 
@@ -128,14 +128,14 @@ The office brought the tool in, but the ministry kept the target of 60 files a d
 
 **Trace it upstream:** The target came from the ministry's business case. The vendor's tool does not read scanned documents, and no one told the caseworkers. The review form is online only.
 
-**A moved barrier:** The tool was brought in to fix a backlog that kept clients waiting, a problem at the level of Action. Without time to check, it created a new problem at the level of Participation.
+**A moved barrier:** The tool was brought in to fix a backlog that kept clients waiting, a barrier at the level of Action. Without time to check, it created a new barrier at the level of Participation.
 
 **Test the fixes:**
 
 | Proposed fix | Result against the six checks |
 |---|---|
 | Send files with scanned documents to a manual-review queue | Fails 3 and 6: those clients move to a separate, slower path, and the cause stays in place for everyone else. |
-| Add a line to every letter saying AI was used | Passes the checks, but does not fix the problem: the decision is still made without anyone reading the file. |
+| Add a line to every letter saying AI was used | Passes the checks, but does not remove the barrier: the decision is still made without anyone reading the file. |
 | Summaries link each point to its source page and list what the tool could not read. The caseworker reads the parts the decision turns on before deciding. The target is reset to that pace. Letters name the caseworker and give a direct number. Reviews can be asked for by phone, letter, in person or online. Jordan's decision is reviewed now. | Passes all six. |
 
 **Owner and follow-up:** The regional manager owns the change to how decisions are made and takes the target to the ministry, with a date for an answer within a month. The office will know it is fixed when every decision letter names the person who read the file, and reviews caused by unread documents stop.
