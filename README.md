@@ -4,9 +4,9 @@ A ready-to-use package for keeping people directing the core of their activities
 
 Christopher Power, Professor, School of Mathematical and Computational Sciences, University of Prince Edward Island, Charlottetown, Prince Edward Island, Canada.
 
-Version 0.9 (preprint), December 2026. Licensed under CC BY 4.0 (see [LICENSE.md](LICENSE.md)).
+Version 0.9 (preprint), December 2026. Licensed for non-commercial use: the toolkit under CC BY-NC-SA 4.0, and *Toolkit Origin and Approach* under CC BY-NC-ND 4.0 (see [LICENSE.md](LICENSE.md)).
 
-The toolkit is aligned with *Toolkit Origin and Approach* ([approach/the-approach.md](approach/the-approach.md)), which sets out the ideas behind it.
+The toolkit is aligned with *Toolkit Origin and Approach* ([markdown/10-toolkit-origin-approach.md](markdown/10-toolkit-origin-approach.md)), which sets out the ideas behind it.
 
 **Cite as:** Power, C. (2026). *Universal Design for AI-Mediated (AIM) Activities* (Version 0.9, preprint). Zenodo. https://doi.org/10.5281/zenodo.25036300. See [CITATION.cff](CITATION.cff).
 
@@ -23,7 +23,7 @@ The toolkit is aligned with *Toolkit Origin and Approach* ([approach/the-approac
 | **Workshop Plan** | A 90-minute session for running the AIM Walk with a team, with a planning agenda and a fixing agenda. | [pdf](pdf/07-workshop-plan.pdf) | [docx](word/07-workshop-plan.docx) | [md](markdown/07-workshop-plan.md) |
 | **AIM Diamond Poster** | The diagram on one page, for walls, slides, and meetings. | [pdf](pdf/08-aim-diamond-poster.pdf) | [docx](word/08-aim-diamond-poster.docx) | [md](markdown/08-aim-diamond-poster.md) |
 | **Cases** | Two activities, feedback on student essays and decision letters in a public service, each followed through all three paths. | [pdf](pdf/09-cases.pdf) | [docx](word/09-cases.docx) | [md](markdown/09-cases.md) |
-| **Toolkit Origin and Approach** | The ideas, foundations, and open questions behind the toolkit. Optional reading. | [pdf](approach/the-approach.pdf) | [docx](approach/the-approach.docx) | [md](approach/the-approach.md) |
+| **Toolkit Origin and Approach** | The ideas, foundations, and open questions behind the toolkit. Optional reading. | [pdf](pdf/10-toolkit-origin-approach.pdf) | [docx](word/10-toolkit-origin-approach.docx) | [md](markdown/10-toolkit-origin-approach.md) |
 
 The diagrams are also available on their own in [figures/](figures/): the question diagram, the simplified diamond and the scribe illustration, each as a vector PDF and a PNG.
 
@@ -42,9 +42,9 @@ The diagrams are also available on their own in [figures/](figures/): the questi
 
 ## Adapting the toolkit
 
-You may adapt, translate, and rebrand these materials under CC BY 4.0, provided you credit the author and indicate any changes. Suggested credit:
+You may adapt, translate, and rebrand the toolkit for non-commercial use under CC BY-NC-SA 4.0, provided you credit the author, indicate any changes, and release your version under the same licence. *Toolkit Origin and Approach* may be shared but not adapted (CC BY-NC-ND 4.0). For commercial use, please contact the author. Suggested credit:
 
-> Based on *Universal Design for AI-Mediated (AIM) Activities* by Christopher Power, licensed under CC BY 4.0.
+> Based on *Universal Design for AI-Mediated (AIM) Activities* by Christopher Power, licensed under CC BY-NC-SA 4.0.
 
 If you change the questions, keep the checks in "Before you adopt a fix". They are what keep remedies from sorting or singling people out.
 

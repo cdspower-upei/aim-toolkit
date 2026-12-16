@@ -82,7 +82,7 @@ Sam also has a choice to make about the feedback tool. Sam writes the comments o
 
 # Decision letters in a public service
 
-A regional income-support office decides on applications for support and writes to each person to explain the decision. Kiran is a caseworker. Kiran reads each file, decides, and writes the letter. Jordan is a client, a parent of two who shares custody of the children and applied for a top-up to the family benefit.
+A regional income-support office decides on applications for support and writes to each person to explain the decision. Kiran is a caseworker. Kiran reads each file, decides, and writes the letter. Jordan is a client whose case is managed by Kiran: a parent of two who shares custody of the children and applied for a top-up to the family benefit.
 
 The office has a backlog of several months. The ministry wants to bring in an AI tool that summarizes each case file and drafts the decision letter for the caseworker to approve.
 
@@ -118,7 +118,7 @@ The office has a backlog of several months. The ministry wants to bring in an AI
 
 ## Fix: a decision built on a summary that left out a fact
 
-The office brought the tool in, but the ministry kept the target of 60 files a day. Jordan's application is turned down. The summary said Jordan has no children living at home, because the custody agreement in Jordan's file is a scanned document the tool could not read. The letter is clear and polite. When Jordan calls, no one can say who read the file, and Jordan is told to ask for a review through an online form within 30 days.
+The office brought the tool in, but the ministry kept the target of 60 files a day. Jordan's application is turned down. The summary said Jordan has no children living at home, because the documents about Jordan's custody agreement are scanned, and the tool could not read them. The letter is clear and polite. When Jordan calls, no one can say who read the file, and Jordan is told to ask for a review through an online form within 30 days.
 
 **Describe the problem, not the person:** a client received a wrong decision, based on a summary that left out a fact in their file, and could not tell whether a person had read it. It is written down as a problem with how decisions are made, not with Kiran or with Jordan.
 

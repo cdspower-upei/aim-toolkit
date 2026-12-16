@@ -11,7 +11,7 @@
     }
   ],
   "description": "A practitioner toolkit for keeping people directing the aims and pursuits at the core of their activities when AI comes in, in service of human flourishing. It is organized around three paths: Planning, for a team deciding whether and how to bring AI into an activity or designing a tool around other people's activities; Fixing, for a team responding to a problem someone has met where AI is already in use; and Participating, for a person using AI in their own work. All three draw on the AIM Diamond, built on the Activity Diamond (the person, the pursuit, the tools, rules and setting where the technology sits, and the community, roles and norms around it), with the question \"whose direction?\" at its centre, six questions across three levels (Interaction, Action, Participation), and Pre-Activity and Post-Activity. Every remedy is tested against six nonclusive checks so that fixes do not require anyone to be categorized, marked, or separated. The toolkit contains a Field Guide, three path guides, two worksheets, a 90-minute workshop plan, a poster and two worked cases, each as an accessible PDF, Word document and Markdown, and a document on the approach behind it.",
-  "license": "cc-by-4.0",
+  "license": "cc-by-nc-sa-4.0",
   "keywords": [
     "responsible AI",
     "AI governance",
@@ -24,5 +24,6 @@
     "higher education",
     "public service"
   ],
-  "language": "eng"
+  "language": "eng",
+  "notes": "The toolkit is licensed CC BY-NC-SA 4.0. Toolkit Origin and Approach (10-toolkit-origin-approach) is licensed CC BY-NC-ND 4.0. See LICENSE.md."
 }
