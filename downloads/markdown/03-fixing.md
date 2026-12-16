@@ -8,7 +8,7 @@ orientation: portrait
 
 Barriers in activities with AI often show up as one person's trouble: a student flagged by a detector, a client who received the wrong decision, a caseworker who cannot keep up since the target was reset to the pace of an AI tool. The quick response is to make an exception for that person. But the cause is usually in how the activity was set up, and an exception leaves the cause in place for everyone else, while marking the person who spoke up.
 
-Fixing properly means asking where the barrier came from, and whether people have lost direction over the core of what they were doing. This guide takes you through one **AIM Walk** that starts from a barrier someone has met, and ends with a fix that does not create a new barrier somewhere else. It is for any team that finds, or is told about, a barrier where AI is already in use.
+Fixing properly means asking where the barrier came from, and whether people have lost direction over the core of what they were doing. This guide takes you through one **AIM Walk** that starts from a barrier someone has met, and ends with a fix that does not create a new barrier somewhere else. It is for any team that finds, or is told about, a barrier in an activity that already uses AI.
 
 **What you will have at the end:** a fix that passes the six checks, someone who owns it, a date, and a way to know it worked.
 
