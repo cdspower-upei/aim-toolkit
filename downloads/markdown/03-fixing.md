@@ -38,6 +38,8 @@ List everyone whose activity the problem affects, not only the person who report
 
 *In public service:* Jordan is not the only one affected. Every client whose file holds scanned documents can be decided on in the same way, the caseworkers answer for decisions they had no time to check, and the appeals officers see more reviews. Once the target is found to be part of the cause (step 4), the list grows to every caseworker in the office, whatever problem they have met.
 
+*Field Guide:* "Starting a Walk: Identify Who Is Involved in the Activity", page 6.
+
 ## 3. Place it on the AIM Diamond
 
 Find the edge or edges where the problem sits, and the level: Interaction, Action or Participation. Then ask whose direction the activity now follows. A problem where direction has shifted, where the technology now acts in someone's place on the core of the pursuit, is more serious than it looks, even when the output is good.
@@ -46,7 +48,7 @@ Find the edge or edges where the problem sits, and the level: Interaction, Actio
 
 *In public service:* deciding has become approving, and clients cannot tell whether anyone read their file (question 3). Direction has shifted: the summary frames each decision.
 
-*Field Guide:* "Ask Six Questions" and "Ask Who Is Directing?"
+*Field Guide:* "Walking the Diamond: Six Questions", page 9, and "The Central Question: Whose Direction?", page 6.
 
 ## 4. Trace it upstream
 
@@ -56,7 +58,7 @@ Find the tool, rule, default, target or norm that produced the problem, and who 
 
 *In public service:* the target of 60 files a day came from the ministry's business case, and the vendor's tool could not read scanned documents. No one told the caseworkers.
 
-*Field Guide:* "Pre-Activity: who made the tools and rules?"
+*Field Guide:* "Pre-Activity: who made the tools and rules?", page 12.
 
 ## 5. Look for a moved barrier
 
@@ -66,6 +68,8 @@ Ask whether this problem is the result of an earlier fix. A fix at one level tha
 
 *In public service:* the tool was brought in to clear a backlog that kept clients waiting, a problem at the level of Action. Run at the tool's pace, it created a new problem at the level of Participation.
 
+*Field Guide:* "The Six Checks", page 13.
+
 ## 6. Propose fixes and test them
 
 Write down every proposed fix, including the obvious one, and test each against the six checks. Exceptions, special queues and lowered thresholds for some people usually fail checks 1 to 3. The fix that passes is usually a change to the activity for everyone, often by restating the core of the pursuit so that the rule no longer needs to know what kind of person someone is.
@@ -74,7 +78,7 @@ Write down every proposed fix, including the obvious one, and test each against 
 
 *In public service:* "Send files with scanned documents to a manual-review queue" fails checks 3 and 6. "Link each point in a summary to its source page and list what the tool could not read, have the caseworker read what the decision turns on, reset the target to that pace, and name the caseworker on every letter" passes all six.
 
-*Field Guide:* "Make Six Checks" and "Four patterns to watch for".
+*Field Guide:* "The Six Checks", page 13, and "Four patterns to watch for", page 13.
 
 ## 7. Name an owner, a date, and how you will know
 

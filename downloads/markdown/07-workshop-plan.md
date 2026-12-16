@@ -59,7 +59,7 @@ The first and last parts are the same for both agendas. The middle differs.
 | 0–10 | Welcome and ground rules | Purpose of the session, the ground rules, and the planned use of the technology. |
 | 10–20 | The AIM Diamond in ten minutes | Walk through the poster: whose direction, the core of the pursuit, the four corners, the six questions, the three levels, and Pre- and Post-Activity. |
 | 20–30 | Name the activity and its core | Name the core of the pursuit and the supporting tasks, and who says what the core is. Agree the list of positions, and choose two or three to walk today. |
-| 30–40 | Whose direction? | For each chosen position, place the planned use on the "Whose direction?" table in the Field Guide, from both sides. |
+| 30–40 | Whose direction? | For each chosen position, place the planned use on the table in "Identify How Much Is Handed Over" in the Field Guide, from both sides. |
 | 40–70 | The six questions, as a forecast | In small groups, one per position, work through questions 1 to 6: what would change for this person? About five minutes per question. |
 | 70–80 | Around the AIM Diamond | All together: Pre-Activity and Post-Activity. |
 | 80–88 | The decision and its terms | Decide: not now; yes, for supporting tasks only; or yes, on stated terms. Test the decision and each term against the six checks. |

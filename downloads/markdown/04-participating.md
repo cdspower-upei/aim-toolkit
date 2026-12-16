@@ -28,4 +28,6 @@ These five questions are a pause, not a test. There is no score and no permissio
 
 If AI is not yet used in the activity, your team can use the Plan guide. If something has already gone wrong, use the Fix guide.
 
+*Field Guide:* question 1 draws on "Identify the Core of the Pursuit" and "The Central Question: Whose Direction?" (pages 6 to 7); questions 2 to 4 on "The AIM Diamond" (page 3); and question 5 on "Checking Before and After the Activity" (page 12).
+
 **Two examples:** Alex, a student writing in a second language, writes the argument of each essay and uses a grammar tool on the wording, reading each change and keeping only the ones that keep the meaning. Kiran, a caseworker, writes the explanation in a hard letter in Kiran's own words and uses the office's tool to suggest plainer words, checking each one against the regulation. When the tool's summary of a file suggests a different decision from Kiran's, Kiran takes it to a supervisor, because that judgment acts on someone else.

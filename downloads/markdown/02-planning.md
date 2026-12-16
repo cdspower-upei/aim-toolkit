@@ -24,7 +24,7 @@ Describe what people are doing and why, in two or three sentences, before you de
 
 *Example:* for the students, the core is building an argument; grammar and formatting are supporting tasks. For Sam, the instructor, the core is reading each argument and saying, in Sam's own words, how to make it stronger.
 
-*Field Guide:* "Find the Core of the Pursuit".
+*Field Guide:* "Identify the Core of the Pursuit", page 7.
 
 ## 2. List whose activity it is
 
@@ -32,13 +32,15 @@ A technology rarely acts only on the person using it. List everyone whose activi
 
 *Example:* in the public service case, the list runs from the caseworkers to the clients who receive the letters, the clients whose files go into the tool, the supervisors who set targets, and the appeals officers.
 
+*Field Guide:* "Starting a Walk: Identify Who Is Involved in the Activity", page 6.
+
 ## 3. Ask whose direction
 
-Before anything else, ask whose direction the activity would follow for each person on your list: theirs, through the technology, or the technology's, in their place. Place the planned use on the "Whose direction?" table in "Ask Who Is Directing?". Then ask from the other side: could the people it acts on respond to it, choose the defaults, or refuse? And note who is deciding who directs.
+Before anything else, ask whose direction the activity would follow for each person on your list: theirs, through the technology, or the technology's, in their place. Place the planned use on the table in "Identify How Much Is Handed Over". Then ask from the other side: could the people it acts on respond to it, choose the defaults, or refuse? And note who is deciding who directs.
 
 *Example:* a tool that drafts every feedback comment for Sam to approve moves Sam from writing feedback to checking it, on the part of teaching Sam came for. The students have no say and no way to opt out.
 
-*Field Guide:* "Ask Who Is Directing?"
+*Field Guide:* "The Central Question: Whose Direction?", page 6, and "Identify How Much Is Handed Over", page 7.
 
 ## 4. Walk the six questions as a forecast
 
@@ -46,7 +48,7 @@ Take each of the six questions on the AIM Diamond and ask what would change for 
 
 *Example:* the summarizing tool could drop the one fact a decision turns on, and at 60 files a day no caseworker would have time to catch it. Clients would not know whether anyone read their file (question 3).
 
-*Field Guide:* "Ask Six Questions".
+*Field Guide:* "Walking the Diamond: Six Questions", page 9.
 
 ## 5. Look around the AIM Diamond
 
@@ -54,7 +56,7 @@ Ask who is choosing the technology and its rules, and whether the people affecte
 
 *Example:* the feedback tool would be chosen centrally with no instructors or students involved, and teaching assistants might never learn to write feedback themselves.
 
-*Field Guide:* "Around the AIM Diamond".
+*Field Guide:* "Checking Before and After the Activity", page 12.
 
 ## 6. Decide, and set the terms
 
@@ -68,7 +70,7 @@ Test the decision and every term against the six checks, as you would any fix. T
 
 *Example:* the department chose "yes, for supporting tasks only". Instructors write the comments on each argument; the tool may check them for clarity and tone; comments sit beside the sentences they refer to; turnaround is set at the pace of careful reading; and no one's use is reported.
 
-*Field Guide:* "Make Six Checks".
+*Field Guide:* "The Six Checks", page 13.
 
 ## 7. Set when to walk it again
 
