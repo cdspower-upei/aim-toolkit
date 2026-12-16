@@ -6,23 +6,23 @@ orientation: portrait
 
 # Why fix it properly
 
-Problems with AI often show up as one person's trouble: a student flagged by a detector, a client who received the wrong decision, a caseworker who cannot keep up since the target was reset to the pace of an AI tool. The quick response is to make an exception for that person. But the cause is usually in how the activity was set up, and an exception leaves the cause in place for everyone else, while marking the person who spoke up.
+Barriers in activities with AI often show up as one person's trouble: a student flagged by a detector, a client who received the wrong decision, a caseworker who cannot keep up since the target was reset to the pace of an AI tool. The quick response is to make an exception for that person. But the cause is usually in how the activity was set up, and an exception leaves the cause in place for everyone else, while marking the person who spoke up.
 
-Fixing properly means asking where the problem came from, and whether people have lost direction over the core of what they were doing. This guide takes you through one **AIM Walk** that starts from a problem someone has met, and ends with a fix that does not create a new problem somewhere else. It is for any team that finds, or is told about, a problem where AI is already in use.
+Fixing properly means asking where the barrier came from, and whether people have lost direction over the core of what they were doing. This guide takes you through one **AIM Walk** that starts from a barrier someone has met, and ends with a fix that does not create a new barrier somewhere else. It is for any team that finds, or is told about, a barrier where AI is already in use.
 
 **What you will have at the end:** a fix that passes the six checks, someone who owns it, a date, and a way to know it worked.
 
-**What it takes:** a 90-minute workshop using the fixing agenda in the Workshop Plan, with people from every position the problem reaches, and the Fixing Worksheet. The questions refer to "the technology", because AI is increasingly embedded in a huge variety of different systems we use every day.
+**What it takes:** a 90-minute workshop using the fixing agenda in the Workshop Plan, with people from every position the barrier reaches, and the Fixing Worksheet. The questions refer to "the technology", because AI is increasingly embedded in a huge variety of different systems we use every day.
 
-# Report a Problem
+# Report a Barrier
 
-Make it easy and safe to raise a problem. Anyone should be able to report one in more than one way, without saying anything about their health, disability or background, and without being treated as the problem. Write every problem down as a problem with the activity, not with a person.
+Make it easy and safe to report a barrier. Anyone should be able to do so in more than one way, without saying anything about their health, disability or background, and without being treated as the problem. Write every barrier down as part of the activity, not of a person.
 
 # Follow Seven Steps
 
 Each step points to the part of the Field Guide it uses. Each step has an example from both cases in this package: a student flagged by an AI-writing detector, and a client who received a decision built on a summary that left out a fact.
 
-## 1. Describe the problem, not the person
+## 1. Describe the barrier, not the person
 
 Describe what happened, to whom, and what it cost them, in their terms. Leave out diagnoses, personal details, and guesses about the cause.
 
@@ -32,17 +32,17 @@ Describe what happened, to whom, and what it cost them, in their terms. Leave ou
 
 ## 2. Find whose activity it is
 
-List everyone whose activity the problem affects, not only the person who reported it: the people using the technology, the people who receive what it produces, the people whose information goes in, and the the people whose work has changed. One report usually stands for many people who did not report. You do not know the cause yet. Once you have traced it (step 4), come back to the list created in this step, because the same cause often reaches people who have met a different problem.
+List everyone whose activity the barrier affects, not only the person who reported it: the people using the technology, the people who receive what it produces, the people whose information goes in, and the people whose work has changed. One report usually stands for many people who did not report. You do not know the cause yet. Once you have traced it (step 4), come back to the list created in this step, because the same cause often reaches people who have met a different barrier.
 
 *In education:* Alex is not the only one affected. Every student who writes in a second language or with writing support can be flagged in the same way, and the instructors must act on the flags. Once the policy is found to be part of the cause (step 4), the list grows to the students with accommodations, whose use is now logged.
 
-*In public service:* Jordan is not the only one affected. Every client whose file holds scanned documents can be decided on in the same way, the caseworkers answer for decisions they had no time to check, and the appeals officers see more reviews. Once the target is found to be part of the cause (step 4), the list grows to every caseworker in the office, whatever problem they have met.
+*In public service:* Jordan is not the only one affected. Every client whose file holds scanned documents can be decided on in the same way, the caseworkers answer for decisions they had no time to check, and the appeals officers see more reviews. Once the target is found to be part of the cause (step 4), the list grows to every caseworker in the office, whatever barrier they have met.
 
 *Field Guide:* "Starting a Walk: Identify Who Is Involved in the Activity", page 6.
 
 ## 3. Place it on the AIM Diamond
 
-Find the edge or edges where the problem sits, and the level: Interaction, Action or Participation. Then ask whose direction the activity now follows. A problem where direction has shifted, where the technology now acts in someone's place on the core of the pursuit, is more serious than it looks, even when the output is good.
+Find the edge or edges where the barrier sits, and the level: Interaction, Action or Participation. Then ask whose direction the activity now follows. A barrier where direction has shifted, where the technology now acts in someone's place on the core of the pursuit, is more serious than it looks, even when the output is good.
 
 *In education:* the detector turns a difference in writing into suspicion (question 4), and the accommodation rule sorts students into kinds and logs how they work (question 6). Direction has not shifted: Alex builds the argument, and the grammar tool works on the wording.
 
@@ -52,7 +52,7 @@ Find the edge or edges where the problem sits, and the level: Interaction, Actio
 
 ## 4. Trace it upstream
 
-Find the tool, rule, default, target or norm that produced the problem, and who made it. Many problems are built far from the activity, by vendors, by people who write policy, or by the targets set around the technology. Ask whether the people affected had a say, and who can change it now.
+Find the tool, rule, default, target or norm that produced the barrier, and who made it. Many barriers are built far from the activity, by vendors, by people who write policy, or by the targets set around the technology. Ask whether the people affected had a say, and who can change it now.
 
 *In education:* the policy and the detector came from an academic committee responding to instructors struggling with AI in their classrooms. There were no students on the committee, and no one tested the detector on writing by second-language students. The syllabus echoes the policy, saying who may use tools instead of saying what the essay is meant to show.
 
@@ -62,11 +62,11 @@ Find the tool, rule, default, target or norm that produced the problem, and who 
 
 ## 5. Look for a moved barrier
 
-Ask whether this problem is the result of an earlier fix. A fix at one level that creates a problem at a higher level has not worked: the barrier has moved, and the activity is still closed to people wanting to participate in it.
+Ask whether this barrier is the result of an earlier fix. A fix at one level that creates a barrier at a higher level has not worked: the barrier has moved, and the activity is still closed to people wanting to participate in it.
 
 *In education:* the grammar tool opened essay writing to Alex at the level of Action. The accommodation-only policy and the detector closed it again at the level of Participation.
 
-*In public service:* the tool was brought in to clear a backlog that kept clients waiting, a problem at the level of Action. Run at the tool's pace, it created a new problem at the level of Participation.
+*In public service:* the tool was brought in to clear a backlog that kept clients waiting, a barrier at the level of Action. Run at the tool's pace, it created a new barrier at the level of Participation.
 
 *Field Guide:* "The Six Checks", page 13.
 

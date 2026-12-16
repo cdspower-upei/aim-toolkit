@@ -12,7 +12,7 @@ In this toolkit, we use the shorthand *using AI* to refer to predictive AI that 
 
 In some ways, AI is the same as other technologies, in that it can help automate the tedious or time-consuming parts of an activity while people continue to pursue the thing they want to accomplish. However, unlike many other technologies, AI can now take over parts of the activity that people came to do, the parts that bring meaning to their work, learning and play. When it does, the work still gets done, but with people no longer directing the part that brought meaning to them. This toolkit aims to keep people directing the AI-mediating technology, so that it leaves people more able to pursue what they value, not less.
 
-The toolkit itself is called *Universal Design for AI-Mediated Activities (UD-AIM)*. Its method is the **AIM Walk**, which asks people planning to use AI, fixing problems caused by AI, or participating in activities with AI to stop and challenge different parts of an activity, represented by the *AIM Diamond*, asking at each corner of the diamond how the technology changes the activity for people and whose direction the AI follows. It does not give scores or grant permission. It helps you notice who might lose direction, be left out, or be worn down, and find changes that work for everyone.
+The toolkit itself is called *Universal Design for AI-Mediated Activities (UD-AIM)*. Its method is the **AIM Walk**, which asks people planning to use AI, fixing barriers caused by AI, or participating in activities with AI to stop and challenge different parts of an activity, represented by the *AIM Diamond*, asking at each corner of the diamond how the technology changes the activity for people and whose direction the AI follows. It does not give scores or grant permission. It helps you notice who might lose direction, be left out, or be worn down, and find changes that work for everyone.
 
 # Choose your path
 
@@ -22,7 +22,7 @@ The toolkit is organized around three uses. Each has its own short guide. **Star
 | Path | When to use it | What you will have at the end |
 |---|---|---|
 | **Plan** | Your team is deciding whether, and how, to bring AI into an activity, or is designing an AI tool or service around other people's activities. | A decision, the terms of use, and when to look again. |
-| **Fix** | Someone has run into a problem in an activity where AI is already in use. | A fix that passes the six checks, an owner, a date, and a way to know it worked. |
+| **Fix** | Someone has met a barrier in an activity where AI is already in use. | A fix that passes the six checks, an owner, a date, and a way to know it worked. |
 | **Participate** | You are about to use AI in your own work, learning or play. | A choice to go ahead, change how you use it, or take it to your team. |
 
 **Where the paths use this guide:** The table lists the parts of this Field Guide, the page each starts on, and the steps of each path that use it. The Participate guide stands on its own, but its five questions draw on the parts shown.
@@ -49,7 +49,7 @@ The toolkit is organized around three uses. Each has its own short guide. **Star
 - **Cases**: two activities, feedback on student essays and decision letters in a public service, each followed through all three paths.
 - **Toolkit Origin and Approach**: for readers who want the ideas, the foundations, and the open questions. You can use this toolkit without reading it in detail, but it explains some of the key ideas, including the Activity Diamond from which this toolkit gets its name.
 
-Each piece comes as an accessible PDF, as an accessible Word document you can edit and fill in, and as a Markdown file. Should you run into any accessibility problems, please reach out to cdspower@upei.ca to see if we can find a solution together.
+Each piece comes as an accessible PDF, as an accessible Word document you can edit and fill in, and as a Markdown file. Should you run into any accessibility barriers, please reach out to cdspower@upei.ca to see if we can find a solution together.
 
 **How long it takes:** reading this guide from start to finish takes about 30 minutes, but you can begin your path without doing so. Planning or fixing one use of AI takes a 90-minute workshop, plus time afterwards to act on what you find. Participating takes a few minutes.
 
@@ -59,7 +59,7 @@ Each piece comes as an accessible PDF, as an accessible Word document you can ed
 
 **Look at the activity, not the tool:** People don't "use an AI assistant". They write a report, mark an assignment, or answer a client. A technology is used well when the *activity* still works for everyone who takes part in it, including the people who receive what it produces. Looking at the activity also means you do not start from scratch: most of the barriers people meet with AI are ones that accessibility and design have known about for decades, often made worse when AI intensifies or augments those barriers.
 
-**Fix things for everyone, without putting people into categories:** A fix that only works once someone has said what kind of person they are, or that makes their path visible to others, or that treats them as the one who needs help, creates new problems. The best fixes are built into the activity for everyone from the start.
+**Fix things for everyone, without putting people into categories:** A fix that only works once someone has said what kind of person they are, or that makes their path visible to others, or that treats them as the one who needs help, creates new barriers. The best fixes are built into the activity for everyone from the start.
 
 # The AIM Diamond
 
@@ -93,7 +93,7 @@ At the centre of the diamond is the **central question**: who is directing the a
 
 # The AIM Walk
 
-The ***AI-Mediated Diamond Walk (AIM Walk)*** is used in each of the three guides: planning to use AI, fixing a problem where AI is already deployed, and participating as an individual using AI.
+The ***AI-Mediated Diamond Walk (AIM Walk)*** is used in each of the three guides: planning to use AI, fixing a barrier where AI is already deployed, and participating as an individual using AI.
 
 Each section of the **AIM Walk** below has specific things to look for, and examples from the two cases.
 
@@ -374,7 +374,7 @@ Many barriers are built somewhere else, by vendors, by the people who write tech
 - Are the costs of using the technology, including its environmental cost, in proportion to what it adds?
 - What happens when the technology changes, or is withdrawn?
 - What happens when a *person* changes, for example after an illness or injury?
-- Has a fix created a new problem somewhere else on the AIM Diamond?
+- Has a fix created a new barrier somewhere else on the AIM Diamond?
 
 <!-- not-on-site -->
 
@@ -392,7 +392,7 @@ Many barriers are built somewhere else, by vendors, by the people who write tech
 
 <!-- end not-on-site -->
 
-Whether you are planning or fixing, test every proposal against these six checks: a decision to bring the technology in, a rule about how it is used, or a fix for a problem someone has met. A proposal that fails one of them will probably move the problem somewhere else on the AIM Diamond.
+Whether you are planning or fixing, test every proposal against these six checks: a decision to bring the technology in, a rule about how it is used, or a fix for a barrier someone has met. A proposal that fails one of them will probably move the barrier somewhere else on the AIM Diamond.
 
 1. Does it require anyone to **say what kind of person they are**?
 2. Does it make anyone's path **visible to others**, in records, displays, or treatment?

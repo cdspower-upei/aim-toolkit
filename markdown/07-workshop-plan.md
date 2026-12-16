@@ -6,7 +6,7 @@ orientation: portrait
 
 # What this workshop does
 
-This 90-minute workshop takes a team through one AIM Walk around the AIM Diamond for a single use of AI, or of another technology. It has two agendas. Use the **planning agenda** when AI is not yet in the activity, or when you are designing a tool or service. Use the **fixing agenda** when someone has met a problem where AI is already in use. Either way, the aim is the same: that the people in the activity keep directing the core of what they do.
+This 90-minute workshop takes a team through one AIM Walk around the AIM Diamond for a single use of AI, or of another technology. It has two agendas. Use the **planning agenda** when AI is not yet in the activity, or when you are designing a tool or service. Use the **fixing agenda** when someone has met a barrier where AI is already in use. Either way, the aim is the same: that the people in the activity keep directing the core of what they do.
 
 By the end, the team will have:
 
@@ -34,7 +34,7 @@ Invite **6 to 12 people** who between them cover each position the technology af
 **Prepare:**
 
 - [ ] Choose one use of a technology and describe it in two or three sentences: what people are doing, and what the technology does or would do.
-- [ ] For fixing: write down the problem as it was met, as a problem with the activity, not with a person. Leave out anything that could identify who reported it, unless they have asked to be named.
+- [ ] For fixing: write down the barrier as it was met, as part of the activity, not of a person. Leave out anything that could identify who reported it, unless they have asked to be named.
 - [ ] Gather the rules that apply: technology or AI policy, disclosure rules, targets, and any exemption process.
 - [ ] Draft a first list of positions the technology affects.
 - [ ] Send the Field Guide, the Plan or Fix guide, and the poster at least three working days ahead, in the formats people need.
@@ -70,11 +70,11 @@ The first and last parts are the same for both agendas. The middle differs.
 <!-- cols: L{1.7cm}L{4.6cm}Y -->
 | Time | Segment | What happens |
 |---|---|---|
-| 0–10 | Welcome and ground rules | Purpose of the session, the ground rules, and the problem as it was met. |
+| 0–10 | Welcome and ground rules | Purpose of the session, the ground rules, and the barrier as it was met. |
 | 10–20 | The AIM Diamond in ten minutes | Walk through the poster: whose direction, the core of the pursuit, the four corners, the six questions, the three levels, and Pre- and Post-Activity. |
-| 20–30 | Whose activity is it? | List everyone whose activity the problem affects, not only the person who reported it. Name the core of the pursuit. Choose two or three positions to walk today. |
-| 30–50 | Place it on the AIM Diamond | In small groups, one per position, find the edges and levels where the problem sits, and ask whose direction the activity now follows. |
-| 50–65 | Where it came from | All together: trace the problem upstream to the tool, rule, default, target or norm that produced it, and who made it. Ask whether it is a moved barrier. |
+| 20–30 | Whose activity is it? | List everyone whose activity the barrier affects, not only the person who reported it. Name the core of the pursuit. Choose two or three positions to walk today. |
+| 30–50 | Place it on the AIM Diamond | In small groups, one per position, find the edges and levels where the barrier sits, and ask whose direction the activity now follows. |
+| 50–65 | Where it came from | All together: trace the barrier upstream to the tool, rule, default, target or norm that produced it, and who made it. Ask whether it is a moved barrier. |
 | 65–85 | Fixes and checks | Propose fixes, including the obvious one, and test each against the six checks. Prefer restating the core over an exception. |
 | 85–90 | Actions and close | Assign an owner, a date, and how you will know it worked. Agree how to put right what happened to the person who reported it. |
 
@@ -85,7 +85,7 @@ The first and last parts are the same for both agendas. The middle differs.
 1. We talk about the activity and how it is set up, not about anyone's body, mind, or diagnosis.
 2. Nobody has to share personal information to take part.
 3. A barrier counts whether it affects one person or everyone.
-4. A problem is a problem with the activity, not with the person who met it.
+4. A barrier is in the activity, not in the person who met it.
 5. Every decision and every fix is tested against the six checks before we adopt it.
 
 ## Prompts for each segment
@@ -135,7 +135,7 @@ The first and last parts are the same for both agendas. The middle differs.
 - Share the completed worksheets with everyone who took part, in accessible formats, within a week.
 - Record each action with its owner and date in your usual tracking system.
 - Walk the remaining positions in follow-up sessions.
-- For fixing: tell the person who reported the problem what will change and when, in the way they prefer.
+- For fixing: tell the person who reported the barrier what will change and when, in the way they prefer.
 - Take the AIM Walk again whenever the technology, the rules, or the people change in a meaningful way, and at least once a year.
 
 # Adapt the Workshop

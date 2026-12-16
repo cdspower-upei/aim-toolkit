@@ -7,37 +7,37 @@ fillable: true
 
 # How to use this worksheet
 
-Each copy records one **AIM Walk** that starts from a problem someone has met where AI, or another technology, is already in use. Fill in **one copy for each person whose activity the problem affects**: the person who met it, and anyone else it affects, even if they have not reported it. The cause comes later, under "Where it came from": at the start, you know what happened, not why. Write the problem as a problem with the activity, not with a person, and leave out diagnoses and personal details. No one needs to disclose anything about themselves to report a problem or to take part.
+Each copy records one **AIM Walk** that starts from a barrier someone has met where AI, or another technology, is already in use. Fill in **one copy for each person whose activity the barrier affects**: the person who met it, and anyone else it affects, even if they have not reported it. The cause comes later, under "Where it came from": at the start, you know what happened, not why. Write the barrier down as part of the activity, not of a person, and leave out diagnoses and personal details. No one needs to disclose anything about themselves to report a barrier or to take part.
 
 The steps follow the Fix guide. The numbers match the edges of the AIM Diamond in the Field Guide and on the poster.
 
 <!-- newpage -->
 
-# Describe the Problem
+# Describe the Barrier
 
 <!-- cols: L{5.2cm}Y -->
 <!-- rowheight: 1.1cm -->
 | Item | Details |
 |---|---|
-| Describe the problem, not the person: what happened, and what it cost the people it reached | |
+| Describe the barrier, not the person: what happened, and what it cost the people it reached | |
 | Activity (what people are doing, and why) | |
 | Technology and what it does in this activity | |
 | Position this copy is written from | |
 | Core of the pursuit: the part the activity exists to do or to build | |
-| Everyone else the problem affects, whether or not they reported it | |
+| Everyone else the barrier affects, whether or not they reported it | |
 | Team and date | |
 
 <!-- newpage -->
 
 # Place It on the AIM Diamond
 
-Mark the steps where the problem sits, and write what you found.
+Mark the steps where the barrier sits, and write what you found.
 
 <!-- cols: L{2.3cm}L{5.4cm}L{1.6cm}Y -->
 <!-- rowheight: 2.4cm -->
 | Step | Question | Here? | What we found |
 |---|---|---|---|
-| Start | Is the technology adding what it was meant to add? Did the person who met the problem know whom to ask, and could they ask without being singled out? | | |
+| Start | Is the technology adding what it was meant to add? Did the person who met the barrier know whom to ask, and could they ask without being singled out? | | |
 | Whose direction? | Has direction shifted? Whose direction now: the person's, through the technology, or the technology's, in their place? Do they still do the part they care about? Can the people it acts on respond and direct what happens to them: a say in the rules, a choice of defaults, a way to refuse? Who decided who directs? | | |
 | 1 | Can the person interact with the technology? Can everyone use it, with the tools they rely on, without constant correcting? | | |
 | 2 | Can the person act toward their pursuit? Can they take the actions it calls for, at a pace that fits them, and get a usable result without special ways of wording requests? | | |
@@ -58,7 +58,7 @@ Mark the steps where the problem sits, and write what you found.
 |---|---|
 | The tool, rule, default, target or norm that produced it | |
 | Who made it, and whether the people affected had a say | |
-| Who else this cause reaches, who may have met a different problem | |
+| Who else this cause reaches, who may have met a different barrier | |
 | Who can change it now | |
 | Is it a moved barrier: the result of an earlier fix at another level? | |
 
