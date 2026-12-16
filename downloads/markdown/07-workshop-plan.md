@@ -121,7 +121,11 @@ The first and last parts are the same for both agendas. The middle differs.
 **Fixes and checks:**
 
 - "Would this fix work without anyone telling us what kind of person they are?"
-- "Does it put anyone on a separate path, or leave a mark in a record?"
+- "Could anyone else see who is using it, or would it leave a mark in a record?"
+- "Does it put anyone on a separate path, in a separate queue, or in a separate group?"
+- "Does the person still do the core of the activity themselves, or does someone, or something, now do it for them?"
+- "Is it there for everyone from the start, or only for someone who asks?"
+- "Whichever way someone goes through the activity, do they reach the same pursuit, the same people and the same outcomes?"
 
 ## Watch for
 
