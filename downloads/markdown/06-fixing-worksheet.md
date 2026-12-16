@@ -7,7 +7,7 @@ fillable: true
 
 # How to use this worksheet
 
-Each copy records one **AIM Walk** that starts from a barrier someone has met where AI, or another technology, is already in use. Fill in **one copy for each person whose activity the barrier affects**: the person who met it, and anyone else it affects, even if they have not reported it. The cause comes later, under "Where it came from": at the start, you know what happened, not why. Write the barrier down as part of the activity, not of a person, and leave out diagnoses and personal details. No one needs to disclose anything about themselves to report a barrier or to take part.
+Each copy records one **AIM Walk** that starts from a barrier in an activity that already uses AI or another technology. Fill in **one copy for each person whose activity the barrier affects**: the person who met it, and anyone else it affects, even if they have not reported it. The cause comes later, under "Where it came from": at the start, you know what happened, not why. Write the barrier down as part of the activity, not of a person, and leave out diagnoses and personal details. No one needs to disclose anything about themselves to report a barrier or to take part.
 
 The steps follow the Fix guide. The numbers match the edges of the AIM Diamond in the Field Guide and on the poster.
 
