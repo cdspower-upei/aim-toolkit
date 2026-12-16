@@ -22,7 +22,7 @@ The toolkit is organized around three uses. Each has its own short guide. **Star
 | Path | When to use it | What you will have at the end |
 |---|---|---|
 | **Plan** | Your team is deciding whether, and how, to bring AI into an activity, or is designing an AI tool or service around other people's activities. | A decision, the terms of use, and when to look again. |
-| **Fix** | Someone has met a barrier in an activity where AI is already in use. | A fix that passes the six checks, an owner, a date, and a way to know it worked. |
+| **Fix** | Your team is fixing a barrier in an activity that already uses AI. | A fix that passes the six checks, an owner, a date, and a way to know it worked. |
 | **Participate** | You are about to use AI in your own work, learning or play. | A choice to go ahead, change how you use it, or take it to your team. |
 
 **Where the paths use this guide:** The table lists the parts of this Field Guide, the page each starts on, and the steps of each path that use it. The Participate guide stands on its own, but its five questions draw on the parts shown.
@@ -93,7 +93,7 @@ At the centre of the diamond is the **central question**: who is directing the a
 
 # The AIM Walk
 
-The ***AI-Mediated Diamond Walk (AIM Walk)*** is used in each of the three guides: planning to use AI, fixing a barrier where AI is already deployed, and participating as an individual using AI.
+The ***AI-Mediated Diamond Walk (AIM Walk)*** is used in each of the three guides: planning to use AI, fixing a barrier in an activity that already uses AI, and participating as an individual using AI.
 
 Each section of the **AIM Walk** below has specific things to look for, and examples from the two cases.
 

@@ -1,6 +1,6 @@
 # Universal Design for AI-Mediated (AIM) Activities
 
-A ready-to-use package for keeping people directing the core of their activities when AI comes in: for teams planning to bring AI into an activity, teams fixing a barrier where AI is already in use, and anyone using AI in their own work.
+A ready-to-use package for keeping people directing the core of their activities when AI comes in: for teams planning to bring AI into an activity, teams fixing a barrier in an activity that already uses AI, and anyone using AI in their own work.
 
 Christopher Power, Professor, School of Mathematical and Computational Sciences, University of Prince Edward Island, Charlottetown, Prince Edward Island, Canada.
 
@@ -16,7 +16,7 @@ The toolkit is aligned with *Toolkit Origin and Approach* ([markdown/10-toolkit-
 |---|---|---|---|---|
 | **Field Guide** | Why human direction matters, the three paths, core of activities versus supporting tasks, the AIM Diamond and its six questions and the checks for any fix. | [pdf](pdf/01-field-guide.pdf) | [docx](word/01-field-guide.docx) | [md](markdown/01-field-guide.md) |
 | **Plan** | For a team deciding whether, and how, to bring AI into an activity, or designing a tool or service: seven steps to a decision and its terms. | [pdf](pdf/02-planning.pdf) | [docx](word/02-planning.docx) | [md](markdown/02-planning.md) |
-| **Fix** | For a team responding to a barrier someone has met where AI is already in use: seven steps to a fix that passes the six checks. | [pdf](pdf/03-fixing.pdf) | [docx](word/03-fixing.docx) | [md](markdown/03-fixing.md) |
+| **Fix** | For a team fixing a barrier in an activity that already uses AI: seven steps to a fix that passes the six checks. | [pdf](pdf/03-fixing.pdf) | [docx](word/03-fixing.docx) | [md](markdown/03-fixing.md) |
 | **Participate** | Five questions on one page for anyone about to use AI in their own work, and when to take a use to the team. | [pdf](pdf/04-participating.pdf) | [docx](word/04-participating.docx) | [md](markdown/04-participating.md) |
 | **Planning Worksheet** | The form a team fills in when planning, one copy for each person the technology would act on. | [pdf](pdf/05-planning-worksheet.pdf) | [docx](word/05-planning-worksheet.docx) | [md](markdown/05-planning-worksheet.md) |
 | **Fixing Worksheet** | The form a team fills in when fixing a barrier, one copy for each person whose activity the barrier affects. | [pdf](pdf/06-fixing-worksheet.pdf) | [docx](word/06-fixing-worksheet.docx) | [md](markdown/06-fixing-worksheet.md) |

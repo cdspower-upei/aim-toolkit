@@ -6,7 +6,7 @@ orientation: portrait
 
 # What this workshop does
 
-This 90-minute workshop takes a team through one AIM Walk around the AIM Diamond for a single use of AI, or of another technology. It has two agendas. Use the **planning agenda** when AI is not yet in the activity, or when you are designing a tool or service. Use the **fixing agenda** when someone has met a barrier where AI is already in use. Either way, the aim is the same: that the people in the activity keep directing the core of what they do.
+This 90-minute workshop takes a team through one AIM Walk around the AIM Diamond for a single use of AI, or of another technology. It has two agendas. Use the **planning agenda** when AI is not yet in the activity, or when you are designing a tool or service. Use the **fixing agenda** when there is a barrier in an activity that already uses AI. Either way, the aim is the same: that the people in the activity keep directing the core of what they do.
 
 By the end, the team will have:
 
@@ -121,7 +121,11 @@ The first and last parts are the same for both agendas. The middle differs.
 **Fixes and checks:**
 
 - "Would this fix work without anyone telling us what kind of person they are?"
-- "Does it put anyone on a separate path, or leave a mark in a record?"
+- "Could anyone else see who is using it, or would it leave a mark in a record?"
+- "Does it put anyone on a separate path, in a separate queue, or in a separate group?"
+- "Does the person still do the core of the activity themselves, or does someone, or something, now do it for them?"
+- "Is it there for everyone from the start, or only for someone who asks?"
+- "Whichever way someone goes through the activity, do they reach the same pursuit, the same people and the same outcomes?"
 
 ## Watch for
 
