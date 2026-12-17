@@ -40,7 +40,7 @@ Before anything else, ask whose direction the activity would follow for each per
 
 *Example:* a tool that drafts every feedback comment for Sam to approve moves Sam from writing feedback to checking it, on the part of teaching Sam came for. The students have no say and no way to opt out.
 
-*Field Guide:* "The Central Question: Whose Direction?", page 6, and "Identify How Much Is Handed Over", page 7.
+*Field Guide:* "The Central Question: Whose Direction?", page 6, and "Identify How Much Is Handed Over", page 8.
 
 ## 4. Walk the six questions as a forecast
 
@@ -74,7 +74,7 @@ Test the decision and every term against the six checks, as you would any fix. T
 
 ## 7. Set when to walk it again
 
-Name the changes that will send you back to the AIM Diamond: a new model or vendor, a change to the rules or targets, the technology taking on more on its own, new people in the activity. Walk it again at least once a year, and if a barrier turns up in the meantime, use the Fix guide.
+Name the changes that will send you back to the AIM Diamond: a new model or vendor, a change to the rules or targets, the technology taking on more on its own, the tools becoming able to take on more of the core, new people in the activity. Walk it again at least once a year, and if a barrier turns up in the meantime, use the Fix guide.
 
 # If you are designing the technology
 

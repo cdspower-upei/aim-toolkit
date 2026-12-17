@@ -34,7 +34,7 @@ The toolkit is organized around three uses. Each has its own short guide. **Star
 | Starting a Walk: Identify Who Is Involved in the Activity | 6 | Step 2 | Step 2 | Question 3 |
 | The Central Question: Whose Direction? | 6 | Step 3 | Step 3 | Question 1 |
 | Identify the Core of the Pursuit | 7 | Step 1 | | Question 1 |
-| Identify How Much Is Handed Over | 7 | Step 3 | Step 3 | Question 1 |
+| Identify How Much Is Handed Over | 8 | Step 3 | Step 3 | Question 1 |
 | Walking the Diamond: Six Questions | 9 | Step 4 | Step 3 | |
 | Checking Before and After the Activity | 12 | Step 5 | Step 4 | Question 5 |
 | The Six Checks | 13 | Step 6 | Steps 5 and 6 | |
@@ -143,6 +143,8 @@ As a result, the central question of the toolkit is: **whose direction decides t
 
 This is very different from the usual question asked about AI: **who is doing the work?**
 
+Usually the two come apart: a person can direct work that a tool carries out. The exception is when doing the work is itself the part people came for, such as experimenting, making something, or working a problem out. Then doing it is part of directing it, and a person who only sets the task and checks the result has lost direction, even though they still decide what gets made.
+
 In each case, the answer could be that it is a person, the AI, or a mixture of both.
 
 To answer this question, we need to break down the Pursuit into the parts that are meaningful to people, and the supporting parts that could be handed over without diminishing that meaning.
@@ -161,7 +163,7 @@ Every activity has a **core**: the part the pursuit exists to do or to build, wh
 
 - What is the part the activity exists to do or build, and what parts bring meaning to the people involved in it?
 - Is it a personal pursuit where someone can choose for themselves what the core is for them (e.g. reasons for playing a game)? 
-- Is it something others decide for them (e.g. organization-driven pursuits in workplaces)?
+- Is it something others define for them (e.g. organization-driven pursuits in workplaces)? If the people doing the work see the core differently, write down both, and whose each is. Wherever you can, go with how the people doing the work see it.
 
 <!-- not-on-site -->
 
@@ -193,12 +195,15 @@ On the other hand, the more of the core that is handed over from the person to t
 | Higher | Is tasked with using the AI and reviewing its output in full, and is said to be accountable | Produces output that shapes decisions about other people | Unclear: the technology frames the person's judgment and acts on someone else |
 | Highest | Sets the task in advance, possibly with some limits, and oversees the steps | Starts and completes steps without case-by-case approval | The technology's, in the person's place |
 
+**When the doing is the point:** if the core is the doing itself, a person who sets the task and reviews the result, but no longer does it, is at the higher levels, whatever they still decide.
+
 <!-- end not-on-site -->
 
 **Look for:**
 
 - Does the person direct the technology, or does it stand in for them?
 - Do they still do the part they care about, or has someone or something taken it over?
+- Has more been handed over, step by step, than anyone decided to hand over?
 - As the technology acts more on its own, are there points where decisions can be reviewed and reversed?
 - Can people choose to use an AI-mediating technology or is it mandated by other rules and norms?
 - Do people who must use the AI-mediating technology get a say in the rules around how it is used?
@@ -371,6 +376,7 @@ Many barriers are built somewhere else, by vendors, by the people who write tech
 **Look for:**
 
 - What will the activity leave people with: skills, dependence, trust, and how it felt? Will people be left judging output they no longer know how to produce?
+- Has it taken away the parts that made the work worth doing?
 - Are the costs of using the technology, including its environmental cost, in proportion to what it adds?
 - What happens when the technology changes, or is withdrawn?
 - What happens when a *person* changes, for example after an illness or injury?
